@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-11-29 08:20 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-11-30 09:29 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. AnyCam: Anything Can Represent Camera for Video Generation
+### 1. MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses
 
-![CV](https://img.shields.io/badge/cs.CV-blue)
+![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
 
-📅 2026-11-25 · ✍️ Weijie Lyu, Zhixin Shu, Yuntian Ke +1 more
+📅 2026-11-27 · ✍️ Sohee Yang, Selcuk Gun, Nora Kassner +25 more
 
-Camera-controlled video generation re-renders a video along a target camera trajectory, yet moving the camera around an object, the most natural way to change the viewpoint of an object-centric scene, remains difficult. Existing methods condition either on camera parameters, which are scale-ambiguous in monocular video, or on explicit geometry such as warped point clouds or depth, which breaks dow...
+As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for clarification or follow instructions that change how they ordinarily use tools and communicate. Moreover, users often make requests through end-user harnesses, such as Hermes and OpenClaw, which chan...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34944v1)
-
----
-
-### 2. Tracking Any Point with Agentic Visual Reasoning
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-11-25 · ✍️ Xuweiyi Chen, Jin Yao, Linzhan Mou +8 more
-
-A general-purpose Vision-Language Model (VLM) has surpassed expert vision models in many domains such as object detection and video recognition. However, point correspondence is known to be challenging for VLMs since it goes beyond object-level recognition: it requires pixel-level localization of the same physical surface point across observations, even when appearance changes or the point disappe...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34943v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37957v1)
 
 ---
 
-### 3. Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning
+### 2. 4EVER: Efficient and Exact Rendering for Volumetric Video with 4D Ellipsoids
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-11-27 · ✍️ Florian Hahlbohm, Linus Franke, Vladislav Golyanik +2 more
+
+Dynamic scene reconstruction methods based on 4D Gaussians suffer from popping, aliasing, and flickering because they inherit the rasterizer approximations of 3D Gaussian Splatting (3DGS). They project primitives instead of integrating them along the ray, blend them in a per-view global order, and sample them without regard to the pixel footprint or the frame rate. Exact Volumetric Ellipsoid Rende...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37956v1)
+
+---
+
+### 3. Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments
 
 ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-11-25 · ✍️ Yalin E. Sagduyu, Tugba Erpek
+📅 2026-11-27 · ✍️ Anqi Li, Yijia Weng, Yang You +2 more
 
-End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantifies the sensitivity to training-test mismatch in channel models. Models trained only on an AWGN channel achieve low bit ...
+A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-releva...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34942v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37955v1)
 
 ---
 
-### 4. Improving and Expanding Video Editing Capabilities Without Videos
+### 4. TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-11-25 · ✍️ Ji Xie, Yanhao Jia, Xiangpeng Yang +4 more
+📅 2026-11-27 · ✍️ Jacob Lin, Simon Weber, Ronald Clark
 
-Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to ne...
+Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not objects, and therefore forecast only the visible part of an object's surface. We introduce the task ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34941v1)
-
----
-
-### 5. LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-11-25 · ✍️ Yipengjing Sun, Chenyang Wang, Boyao Zhou +3 more
-
-We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we factorize avatar synthesis into an animatable 3D intrinsic Gaussian proxy and a causal autoregressive neural shader. This proxy disentangles canonical geometry and reflectance attributes, rapidly rasteriz...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34940v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37954v1)
 
 ---
 
-### 6. A Mesh for Every Moment
+### 5. Local Matters: Calibration Requirements in Online Conformal Forecasting
 
-![CV](https://img.shields.io/badge/cs.CV-blue)
+![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-11-25 · ✍️ Roy Or-El, Jeong Joon Park, Ira Kemelmacher-Shlizerman
+📅 2026-11-27 · ✍️ Manush Sanchela, Pritam Anand
 
-We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing dynamic Gaussian splatting methods either model appearance alone or target isolated objects segmented by foreground masks, and all of them recover meshes by TSDF fusion or Poisson reconstruction, whose...
+This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) me...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34939v1)
-
----
-
-### 7. Tokenisation is not in APX
-
-![CL](https://img.shields.io/badge/cs.CL-green) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-11-25 · ✍️ Violeta Kastreva, Philip Whittington, Dennis Komm +1 more
-
-In this paper, we prove that, unless P=NP, no polynomial-time algorithm can find a tokeniser whose objective is within any constant factor of the optimum, meaning that tokenisation is not in the APX complexity class. We prove this for direct and bottom-up tokenisation, under both a compression or unigram log-likelihood objectives, and for binary or larger alphabets. We further show that, even over...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34938v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37953v1)
 
 ---
 
-### 8. Can image generation help visual reasoning? An empirical study
+### 6. Native Position Reindexing for Sparse Attention
 
-![LG](https://img.shields.io/badge/cs.LG-purple) ![CL](https://img.shields.io/badge/cs.CL-green) ![CV](https://img.shields.io/badge/cs.CV-blue)
+![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
 
-📅 2026-11-25 · ✍️ Xueyang Yu, Yifan Jing, Taiming Lu +5 more
+📅 2026-11-27 · ✍️ Lei Zhu, Zexuan Qiu, Zhiwei Li +8 more
 
-Language models think in words; then multimodal models might think in images. We test whether a generated helper improves the answer to a visual question. A model describes the helper it needs and then answers using the original and generated images together. Across 13 vision-language model and generator pairs, generation lowers mean accuracy by 3.7 percentage points, with declines on nine of ten ...
+Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range intera...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34935v1)
-
----
-
-### 9. Attack Policy Selection can Mislead Monitor Evaluators
-
-![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-11-25 · ✍️ Charlie Griffin, Oliver Makins, Asa Cooper Stickland +4 more
-
-AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured false negative rate is highly sensitive to both the method used to generate attack policies and the level of optimisation ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34934v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37952v1)
 
 ---
 
-### 10. DynMF2: Rigid Motion Factorization by Expectation-Maximization for Monocular 4D Reconstruction and Motion Segmentation
+### 7. CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation
 
-![CV](https://img.shields.io/badge/cs.CV-blue)
+![AI](https://img.shields.io/badge/cs.AI-orange) ![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-11-25 · ✍️ Agelos Kratimenos, Yile Hua, Kostas Daniilidis
+📅 2026-11-27 · ✍️ Yaobo Liang, Lin Luo, Chengtang Yao +21 more
 
-A single casual video leaves a moving scene under-determined: a point seen once from each place can slide toward or away from the camera and still match every frame. We constrain the reconstruction with the structure of the motion itself. Building on DynMF, we model a scene's motion as a handful of SE(3) trajectories, each rigid, and let every point follow one of them alone, never a blend. DynMF2 ...
+Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling frameworks. While they have delivered increasingly strong results, we investigate how far a simple, general-purpose VLA architecture can go through effective supervision and pretraining. We present C...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34931v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37948v1)
 
 ---
 
-### 11. A gene informed benchmark for BioScoring of pathology foundation models
+### 8. Agnostic Online Learning with Reliable Abstention
 
 ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-11-25 · ✍️ Paul Vilars, Vincent Quoc-Huy Trinh, Maria Vakalopoulou +3 more
+📅 2026-11-27 · ✍️ Omar Montasser
 
-Pathology foundation models are usually compared by their performance on downstream tasks such as classification and retrieval. While such benchmarks measure how useful a model is, they provide no insight into the biology it represents. We introduce BioScore, a benchmark that quantifies how well an image encoder captures cell identities, with spatial transcriptomics of the same tissue as the refer...
+We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversarial injection. The learner never knows which rounds are adversarial, but may abstain without penalty on adversarial injections. The learner's goal is to make few total misclassifications and few abst...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34930v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37947v1)
 
 ---
 
-### 12. High-Fidelity Image Matting with Pixel-Space Diffusion Transformers
+### 9. Jojo4D: Bundle Adjustment Strikes Back in Dynamic Scenes
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-11-25 · ✍️ Baihan Yang, Xin Lin, Yufan Wei +5 more
+📅 2026-11-27 · ✍️ Johannes Weidenfeller, Frano Rajič, Dante Boeri +2 more
 
-Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. However, existing approaches largely rely on latent diffusion models, whose compressed representations and VAE-based reconstruction introduce a mismatch with the high-frequency precision required for matting. We present PixelMatte, a framework that adapts pretraine...
+Accurate 4D reconstruction from a few cameras offers a flexible way to reconstruct dynamic scenes for spatial measurement and robotic interaction. Cameras may be stationary, moving, or mixed, with unknown calibration, making joint recovery of camera parameters and evolving scene geometry in a shared coordinate frame essential. Recent feed-forward models make dense reconstruction from dynamic multi...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34929v1)
-
----
-
-### 13. Diverse Alternative Reasoning Traces for Hard Math Problems
-
-![CL](https://img.shields.io/badge/cs.CL-green) ![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-11-25 · ✍️ Lukas Aichberger, Adam Golinski, Arno Blaas +5 more
-
-Post-training large language models (LLMs) for mathematical reasoning often relies on accepted traces whose final answers pass a verifier. For hard math problems, however, such traces can be rare under independent Monte Carlo (MC) sampling. To address this, we propose Diverse Alternative Reasoning Traces (DART), a trace-mining method that starts from a rejected trace, decomposes it into reasoning ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34928v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37946v1)
 
 ---
 
-### 14. Mixture-of-Loops Transformer
+### 10. Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-11-27 · ✍️ Hai-Long Sun, Chenglei Wang, Jingdong Chen +1 more
+
+Multimodal agents can now develop websites from reference screenshots through long-horizon workflows of perception, coding, and verification. Existing methods typically train agents through supervised fine-tuning (SFT) on trajectories selected by final task outcomes, or reinforcement learning (RL) with trajectory-level rewards. However, even successful trajectories can contain redundant actions, r...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37943v1)
+
+---
+
+### 11. PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090
 
 ![LG](https://img.shields.io/badge/cs.LG-purple) ![CL](https://img.shields.io/badge/cs.CL-green)
 
-📅 2026-11-25 · ✍️ Lianghui Zhu, Shijie Wang, Xinggang Wang +3 more
+📅 2026-11-27 · ✍️ Stephen Chung, Wenyu Du
 
-Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for se...
+It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR research and a major expense in training frontier models. We introduce PocketRL, a low-cost, memory-efficient RLVR code base that trains a 7B model on a single RTX 5090 and a 27B model on only four, witho...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34923v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37942v1)
 
 ---
 
-### 15. $μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents
+### 12. COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields
 
-![CL](https://img.shields.io/badge/cs.CL-green) ![AI](https://img.shields.io/badge/cs.AI-orange)
+![AI](https://img.shields.io/badge/cs.AI-orange) ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-11-25 · ✍️ Qihao Lin, Guanxu Chen, Shuhang Zheng +7 more
+📅 2026-11-27 · ✍️ Xiaoshen Han, Jiahang Cao, Xinghang Li +3 more
 
-Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated prof...
+Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangements, while also performing precise, coordinated actions. Vision-language model (VLM) agents handle the reasoning well, but they are too slow and coarse for real-time control, whereas visuomotor polici...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.34920v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37941v1)
+
+---
+
+### 13. What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-11-27 · ✍️ Nickolay Karlov, Alexey Kravatskiy
+
+It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time, we form delay vectors from samples taken at fixed time lags. We estimate the local intrinsic dimension of their distribution with the MacKay-Ghahramani (MG) variant of the Levina-Bickel estimator, wh...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37938v1)
+
+---
+
+### 14. Bench the Weights: Can AI Agents Debug Neural Networks?
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-11-27 · ✍️ Robin Faro, Antonio Lopardo, Andrea Miele +2 more
+
+Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that tests whether AI agents can debug neural networks in weight space. Each of its 42 problems is a public pretrained network, from seven domains and with up to 230 million parameters, in which a bug-inj...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37936v1)
+
+---
+
+### 15. A Quantum Duality for Grokking Transformers
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-11-27 · ✍️ Yu-An Chen, Henry Liao, Jerry Yao-Chieh Hu
+
+We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state representation of bosonic quantum dynamical systems. We highlight its usefulness through a quantum-chaos-style analysis of Grokking in Transformer training dynamics. In particular, we introduce $\underli...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2611.37934v1)
 
 ---
 
