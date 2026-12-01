@@ -1,0 +1,265 @@
+{
+  "updated": "2026-12-01T17:02:17.293782+00:00",
+  "papers": [
+    {
+      "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+      "url": "http://arxiv.org/abs/2611.41910v1",
+      "summary": "Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbre",
+      "authors": [
+        "Chenchen Jing",
+        "Hongli Guo",
+        "Huarong Jia",
+        "Tianwei Bai",
+        "Che Sun",
+        "Yang Liu",
+        "Chunhua Shen"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+      "url": "http://arxiv.org/abs/2611.41909v1",
+      "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework tha",
+      "authors": [
+        "Xu He",
+        "Runqi Wang",
+        "Hejia Chen",
+        "Jiaming Zhang",
+        "Haoxian Zhang",
+        "Songlin Tang",
+        "Changyuan Zheng",
+        "Yifan Xu",
+        "Minghong Cai",
+        "Liyang Chen",
+        "Yiran Qiao",
+        "Pengfei Wan",
+        "Zhiyong Wu"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement",
+      "url": "http://arxiv.org/abs/2611.41908v1",
+      "summary": "Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrical",
+      "authors": [
+        "Xueyi Liu",
+        "Haozhe Cui",
+        "Xizhe Feng",
+        "He Wang",
+        "Li Yi"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors",
+      "url": "http://arxiv.org/abs/2611.41907v1",
+      "summary": "Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion models, which must capture how content evolves across frames in order to generate coherent motion, provi",
+      "authors": [
+        "Junyuan Xiao",
+        "Guangmo Yi",
+        "Jingqi Tian",
+        "Cheng Chen",
+        "Lionel Z. Wang",
+        "Wenming Yang",
+        "Xinjie Li"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "When and Why Muon Wins: A Complexity-Theoretic Separation from SGD",
+      "url": "http://arxiv.org/abs/2611.41906v1",
+      "summary": "Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show ",
+      "authors": [
+        "Hongyi Tao",
+        "Dingzhi Yu",
+        "Difan Zou",
+        "Lijun Zhang"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "math.OC",
+        "stat.ML"
+      ]
+    },
+    {
+      "title": "Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction",
+      "url": "http://arxiv.org/abs/2611.41905v1",
+      "summary": "Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry,",
+      "authors": [
+        "Frano Rajič",
+        "Yutong Chen",
+        "Haofei Xu",
+        "Zador Pataki",
+        "Marc Pollefeys",
+        "Siyu Tang"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image",
+      "url": "http://arxiv.org/abs/2611.41904v1",
+      "summary": "Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from different views. However, the objectives of architectural visualization (ArchVis) are more specific than t",
+      "authors": [
+        "I-Ting Tsai",
+        "Abe Davis",
+        "Bharath Hariharan"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+      "url": "http://arxiv.org/abs/2611.41903v1",
+      "summary": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have become the mainstream backbone for such models, but face two challenges in robotics. First, joint app",
+      "authors": [
+        "Shu Han",
+        "Bohan Li",
+        "Shuaiwei Wang",
+        "Gen Li",
+        "Hangyu Li",
+        "Yu Dong",
+        "Ji Wu",
+        "Hao Zhao",
+        "Xiaopeng Li"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    {
+      "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+      "url": "http://arxiv.org/abs/2611.41901v1",
+      "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outc",
+      "authors": [
+        "Zisu Huang",
+        "Zicong Zhang",
+        "Jingwen Xu",
+        "Rui Wang",
+        "Yifan Yang",
+        "Muzhao Tian",
+        "Xuemei Gao",
+        "Qi Dai",
+        "Bei Liu",
+        "Kai Qiu",
+        "Dongdong Chen",
+        "Xiaoqing Zheng",
+        "Chong Luo"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Hodge Spectral Concentration in Simplicial Complex Neural Networks",
+      "url": "http://arxiv.org/abs/2611.41894v1",
+      "summary": "Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used for over-smoothing and -sharpening in graph neural networks, we track the feature-normalized lower an",
+      "authors": [
+        "Iris Liao",
+        "Maximilian Krahn",
+        "Emre Ulusoy",
+        "Lennart Bastian",
+        "Tolga Birdal"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "url": "http://arxiv.org/abs/2611.41893v1",
+      "summary": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for in",
+      "authors": [
+        "Guy Levy",
+        "Dana Cohen-Bar",
+        "Dor Verbin",
+        "Or Patashnik",
+        "Daniel Cohen-Or"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "The Emergence of Action Spaces in Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2611.41888v1",
+      "summary": "In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network generates byte sequences, and a shared decoder converts them into values. The environ",
+      "authors": [
+        "Dengzhe Hou",
+        "Fangzhou Lin",
+        "Xueying Zhan",
+        "Kazunori D Yamada"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms",
+      "url": "http://arxiv.org/abs/2611.41887v1",
+      "summary": "Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering, and learning algorithms. For one rank-one Chvátal-Gomory cut, choosing shared multipliers across integer programs is NP-complete and exhibits constant-additive approximation hardne",
+      "authors": [
+        "Dravyansh Sharma"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+      "url": "http://arxiv.org/abs/2611.41884v1",
+      "summary": "Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Metropolitan French. Grounded in the Grand dictionnaire terminologique, it comprises 1,205 sentence pai",
+      "authors": [
+        "Nasma Chaoui",
+        "Richard Khoury"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Seen Is Set in Stone: Do LLM Agents Know When Not to Look?",
+      "url": "http://arxiv.org/abs/2611.41883v1",
+      "summary": "Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it needs to change. The testbed has 60 audited worlds in three families and an exact ",
+      "authors": [
+        "Donghua Zhang"
+      ],
+      "published": "2026-11-30",
+      "categories": [
+        "cs.CL"
+      ]
+    }
+  ]
+}
