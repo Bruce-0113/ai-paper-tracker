@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-01 17:02 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-02 22:25 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection
+### 1. MARS: Segment Anything via Correspondence Matching
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-01 · ✍️ Yufei Deng, Youmin Zhang, Junchao Yuan +5 more
+
+Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the image feature sampled there, and a ViT matches these prompts against the whole image before a DPT h...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02457v1)
+
+---
+
+### 2. Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents
 
 ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-11-30 · ✍️ Chenchen Jing, Hongli Guo, Huarong Jia +4 more
+📅 2026-12-01 · ✍️ John Lau, Ziheng Tan, Chenyu Lu +5 more
 
-Multi-modal large language models (MLLMs) achieve strong vision-language reasoning ability but remain vulnerable to jailbreak attacks that exploit subtle cross-modal cues to bypass safety mechanisms. Detecting such attacks is difficult because harmful data are scarce and rapidly evolving, while detectors trained on known patterns often fail to generalize. In this paper, we cast multi-modal jailbre...
+Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41910v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02456v1)
 
 ---
 
-### 2. Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation
+### 3. GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-11-30 · ✍️ Xu He, Runqi Wang, Hejia Chen +10 more
+📅 2026-12-01 · ✍️ Runyi Yang, Mengjiao Ma, Letian Shi +6 more
 
-Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework tha...
+Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn a compact and structured full scene Gaussian encoder by leveraging a pretrained 3DGS foundation model in our generative...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41909v1)
-
----
-
-### 3. RoboPSer: Reliable and Diverse Robotic Pen Spinning via Guided Model-to-Policy Refinement
-
-![AI](https://img.shields.io/badge/cs.AI-orange) ![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-11-30 · ✍️ Xueyi Liu, Haozhe Cui, Xizhe Feng +2 more
-
-Simulation-trained policies can fail entirely on real robots when dexterous manipulation requires precisely timed forces and contact transitions, even after actuator, delay, and contact calibration. We present a three-stage framework that advances such policies from zero success to reliable execution across ten pen-spinning tasks spanning rapid motion, changing frictional contacts, and geometrical...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41908v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02454v1)
 
 ---
 
-### 4. DiffRAC: Repetitive Action Counting with Video Diffusion Motion Priors
+### 4. CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-11-30 · ✍️ Junyuan Xiao, Guangmo Yi, Jingqi Tian +4 more
+📅 2026-12-01 · ✍️ Junyuan Xiao, Yawen Shao, Siyu Ren +12 more
 
-Repetitive action counting (RAC) requires identifying complete cycles in continuous motion, but visual similarity is an unreliable cue for this: a pose can recur within a single cycle, and pauses or static backgrounds produce high similarity without any repetition. We argue that video diffusion models, which must capture how content evolves across frames in order to generate coherent motion, provi...
+Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible scene content across noise-matched actio...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41907v1)
-
----
-
-### 5. When and Why Muon Wins: A Complexity-Theoretic Separation from SGD
-
-![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-11-30 · ✍️ Hongyi Tao, Dingzhi Yu, Difan Zou +1 more
-
-Matrix-sign optimizers such as Muon show strong empirical gains in LLM pretraining, yet a theoretical explanation for their superiority over standard Stochastic Gradient Descent (SGD) remains elusive. A fundamental barrier is that under classical Euclidean smoothness and finite variance assumptions, SGD is already minimax optimal, leaving no room for any worst-case complexity improvement. We show ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41906v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02452v1)
 
 ---
 
-### 6. Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction
+### 5. Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-11-30 · ✍️ Frano Rajič, Yutong Chen, Haofei Xu +3 more
+📅 2026-12-01 · ✍️ Shangye Song, Yun Sing Koh, Xinyu Zhang
 
-Feed-forward models make multi-view 3D reconstruction fast and robust, but their predictions often remain locally inaccurate and geometrically inconsistent across views. Structure-from-motion (SfM) offers a complementary geometric signal through camera poses and 3D points estimated by correspondence filtering and optimization. To propagate this globally consistent SfM scaffold into dense geometry,...
+Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avoid this by running a shared group of blocks several times per sampling step. However, their sampling remains slow, since every step runs the full network, including several passes of the shared blocks. Training-free caching methods typically reuse cached results after a warm-up o...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41905v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02451v1)
 
 ---
 
-### 7. DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image
+### 6. RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-11-30 · ✍️ I-Ting Tsai, Abe Davis, Bharath Hariharan
+📅 2026-12-01 · ✍️ Maksat Kengeskanov, Nina Konovalova, Ramazan Fazylov +2 more
 
-Rapid prototyping and pre-visualization are critical in architectural design. Generative models have potential to help with these tasks by letting architects turn simple image and text prompts into pre-visualizations of a design concept rendered in the context of its intended environment from different views. However, the objectives of architectural visualization (ArchVis) are more specific than t...
+Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to input instructions, scene context, social norms and physical plausibility. While recent work has made great progress in human motion generation, generation of interactions remains agnostic to scene context and person-specific instructions. To address t...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41904v1)
-
----
-
-### 8. LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-11-30 · ✍️ Shu Han, Bohan Li, Shuaiwei Wang +6 more
-
-Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have become the mainstream backbone for such models, but face two challenges in robotics. First, joint app...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41903v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02450v1)
 
 ---
 
-### 9. EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-11-30 · ✍️ Zisu Huang, Zicong Zhang, Jingwen Xu +10 more
-
-Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outc...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41901v1)
-
----
-
-### 10. Hodge Spectral Concentration in Simplicial Complex Neural Networks
+### 7. Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning
 
 ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-11-30 · ✍️ Iris Liao, Maximilian Krahn, Emre Ulusoy +2 more
+📅 2026-12-01 · ✍️ Ruixiang Zhang
 
-Simplicial neural networks extend learning on graphs to higher-order topological structures, but the dynamics of feature propagation in these networks remain understudied. We develop a framework that characterizes these dynamics through the Hodge decomposition: rather than a single energy, as used for over-smoothing and -sharpening in graph neural networks, we track the feature-normalized lower an...
+Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire response by one bounded importance ratio, enabling mixture-of-experts ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41894v1)
-
----
-
-### 11. FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-11-30 · ✍️ Guy Levy, Dana Cohen-Bar, Dor Verbin +2 more
-
-Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for in...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41893v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02448v1)
 
 ---
 
-### 12. The Emergence of Action Spaces in Reinforcement Learning
+### 8. WASD: Writing Agents Steer Dreams
 
-![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
+![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-11-30 · ✍️ Dengzhe Hou, Fangzhou Lin, Xueying Zhan +1 more
+📅 2026-12-01 · ✍️ Xi Lin, Zhixu Li, Wenqian Zhang +3 more
 
-In reinforcement learning, the form of the actions an agent can produce is usually specified before training. In this study, we developed YamRL, a general-purpose method for generating action spaces that learns through interaction with the environment which values to produce as actions. A recurrent neural network generates byte sequences, and a shared decoder converts them into values. The environ...
+General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41888v1)
-
----
-
-### 13. Computational Complexity of Data-Driven Configuration for Integer Programming, Clustering, and Learning Algorithms
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-11-30 · ✍️ Dravyansh Sharma
-
-Data-driven algorithm design selects configurations for application-specific inputs, but computing an empirically optimal configuration can itself be difficult. We study this problem for integer programming, clustering, and learning algorithms. For one rank-one Chvátal-Gomory cut, choosing shared multipliers across integer programs is NP-complete and exhibits constant-additive approximation hardne...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41887v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02446v1)
 
 ---
 
-### 14. QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers
+### 9. SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents
 
-![CL](https://img.shields.io/badge/cs.CL-green)
+![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-11-30 · ✍️ Nasma Chaoui, Richard Khoury
+📅 2026-12-01 · ✍️ Minkyeong Jeon, Seokju Cho, Eunju Yang +9 more
 
-Recognizing regional linguistic variation is essential for developing language technologies that account for the diversity of language use. We introduce QFrBLiMa, a contrastive benchmark for evaluating the recognition of documented regional associations of linguistic markers in Quebec French and Metropolitan French. Grounded in the Grand dictionnaire terminologique, it comprises 1,205 sentence pai...
+Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs. We propose SpatialPaw, a training-free agenti...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41884v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02447v1)
 
 ---
 
-### 15. Seen Is Set in Stone: Do LLM Agents Know When Not to Look?
+### 10. CoRest: Multi-View Image Restoration with Geometric Guidance
 
-![CL](https://img.shields.io/badge/cs.CL-green)
+![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-11-30 · ✍️ Donghua Zhang
+📅 2026-12-01 · ✍️ Yu-Ju Tsai, Lee Hsin-Ying, Ming-Hsuan Yang
 
-Agent benchmarks assume that observation is safe: reading a record may cost time or money but never removes an option. We test whether language-model agents notice when this fails. In our testbed an agent may read records and then travel back in time once; what it has read stays true, so reading can lock the fact it needs to change. The testbed has 60 audited worlds in three families and an exact ...
+Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image independently overlooks details visible in other views, while generative restoration may introduce plausible content that does not match the scene. Using complementary views is challenging because viewpoint changes, partial overlap, and varying image quality make useful reference...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2611.41883v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02445v1)
+
+---
+
+### 11. What if ...? Interventional Resimulation of Physical Interactions from Video
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-01 · ✍️ Rui Zhang, Yuming Li, Yingbang Zang +7 more
+
+Humans can mentally rewind a physical scene to envision altered outcomes or new viewpoints. Yet existing controllable video models typically steer motion from a static frame or with 2D cues that leave ongoing momentum ambiguous, while physics-based pipelines rely on test-time 3D reconstruction or external simulators. We study physical scene resimulation from video through an end-to-end approach th...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02444v1)
+
+---
+
+### 12. 4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-01 · ✍️ Nathalie Claire Chang, Yehonathan Litman, Xiaoxuan Ma +4 more
+
+We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deformation, and camera-space transformation from casually captured monocular videos. While optimization-based methods can reconstruct dynamic objects from real-world videos, they require costly per-sequence optimization; conversely, feed-forward alternatives enable efficient inference...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02443v1)
+
+---
+
+### 13. Freehand: The Bitter Lesson Comes to Agent Harnesses
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-01 · ✍️ Zezi Zeng, Yuke Zhao, Muzhao Tian +7 more
+
+The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02442v1)
+
+---
+
+### 14. Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-01 · ✍️ Hanzhe Hu, Shubham Tulsiani
+
+Multi-view visual geometry learning has made rapid progress, but its scalability remains limited by supervision. State-of-the-art reconstruction models typically rely on datasets with geometry and camera annotations, which are costly to obtain, while novel-view generation models similarly require calibrated multi-view data, restricting their ability to learn from raw video collections. We present ...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02440v1)
+
+---
+
+### 15. Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-01 · ✍️ Guian Fang, Mengsha Liu, Mike Zheng Shou
+
+Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existing approaches fall into two families: one directly produces non-editable raster images, while the other generates vector code but asks the model to predict absolute coordinates, which is where layout errors originate and where they are hardest to repair automatically. We propose A...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.02439v1)
 
 ---
 
