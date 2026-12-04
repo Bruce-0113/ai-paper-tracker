@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-02 22:25 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-04 01:46 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. MARS: Segment Anything via Correspondence Matching
+### 1. EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
 
-![CV](https://img.shields.io/badge/cs.CV-blue)
+![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-12-01 · ✍️ Yufei Deng, Youmin Zhang, Junchao Yuan +5 more
+📅 2026-12-02 · ✍️ Qixin Xiao, Zhengjie Xu, Ye Li +2 more
 
-Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the image feature sampled there, and a ViT matches these prompts against the whole image before a DPT h...
+Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot comm...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02457v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04361v1)
 
 ---
 
-### 2. Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents
+### 2. WAMderer: Spatially Grounded World-Action Model for Coherent Traversals
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-02 · ✍️ Siyoon Jin, Dahyun Chung, Deokhwa Kim +3 more
+
+Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray toke...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04359v1)
+
+---
+
+### 3. Grounded Policy Learning for Computer Use Agents
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green) ![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-02 · ✍️ Hyunseo Yang, Byungwoo Jeon, Jinheon Baek +1 more
+
+Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its i...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04357v1)
+
+---
+
+### 4. LoP3R: Long Sequence Panoramic 3D Reconstruction
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-02 · ✍️ Mungyeom Kim, Jahyeok Koo, Jongmin Lee +6 more
+
+Panoramic cameras capture the full $360^\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with feed-forward geometry transformers. However, they either ignore the fact that views from the same panor...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04356v1)
+
+---
+
+### 5. Rover: Interaction-Preserving Video Reshooting
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-02 · ✍️ Chaoyue Song, Tianshi Cao, Kangxue Yin +6 more
+
+Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for interaction-preserving video reshooting. Our approach distills interaction and dynamics priors from a p...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04354v1)
+
+---
+
+### 6. FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-02 · ✍️ Hongbo Chen, Zihao Ren
+
+The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks. We first reformulate the wel...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04353v1)
+
+---
+
+### 7. ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-02 · ✍️ Liming Kuang, Yordanka Velikova, Luca Collorone +3 more
+
+Active 3D reconstruction has advanced quickly, yet most methods are developed and compared under favorable assumptions about the environment, sensing, and the clock: scenes are static with known bounds, camera poses and depth are provided, and budgets omit in-place rotation or planning time. However, in deployment, how a method spends its time matters as much as how it selects views. We introduce ...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04350v1)
+
+---
+
+### 8. Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-02 · ✍️ Woojeong Jin, Ho-Deok Jang, Inwoong Lee +4 more
+
+Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expre...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04349v1)
+
+---
+
+### 9. Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-02 · ✍️ Adolfo Gonzalez, Victor Parada
+
+Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an extern...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04348v1)
+
+---
+
+### 10. TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-02 · ✍️ Duochao Shi, Weijie Wang, Donny Y. Chen +5 more
+
+Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT-Drive, a local-to-global framework tailored to this structure: views synchronize...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04347v1)
+
+---
+
+### 11. SpatialDarwin: Harness Evolution for Spatial Reasoning
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-02 · ✍️ Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani
+
+Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04338v1)
+
+---
+
+### 12. Inferring cognitive profiles with cognition-conditioned deep inverse planning
 
 ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-01 · ✍️ John Lau, Ziheng Tan, Chenyu Lu +5 more
+📅 2026-12-02 · ✍️ Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang +4 more
 
-Agentic search enables agents to discover relevant sources and acquire evidence to support reasoning, planning, and decision-making. End-to-end evaluations combine these abilities, making failures after source discovery difficult to diagnose. As such, we introduce InSite-Bench, comprising 802 tasks across 145 real-world websites. Each task specifies a starting URL and source boundary for studying ...
+Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or c...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02456v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04336v1)
 
 ---
 
-### 3. GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion
+### 13. Native Autoregressive Few-step Video Diffusion Model
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-01 · ✍️ Runyi Yang, Mengjiao Ma, Letian Shi +6 more
+📅 2026-12-02 · ✍️ Haoyu Wu, Weiyang Jin, Sijin Chen +7 more
 
-Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn a compact and structured full scene Gaussian encoder by leveraging a pretrained 3DGS foundation model in our generative...
+We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring an additional ODE-init stage to bridge the gap between bidirectional and AR models, yielding subopti...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02454v1)
-
----
-
-### 4. CohereWorld: Reinforcing Spatial and Long-Horizon Consistency in Interactive World Models
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-01 · ✍️ Junyuan Xiao, Yawen Shao, Siyu Ren +12 more
-
-Interactive video world models often struggle to preserve scene identity and geometry across viewpoint changes and extended exploration. We present CohereWorld, a reinforcement learning post-training framework that introduces two complementary rewards for spatial and long-horizon consistency. The Cross-Action Branch Consistency Reward aligns jointly visible scene content across noise-matched actio...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02452v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04334v1)
 
 ---
 
-### 5. Let the Loop Decide: Training-Free Loop-Guided Caching for Looped Diffusion Transformers
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-01 · ✍️ Shangye Song, Yun Sing Koh, Xinyu Zhang
-
-Larger diffusion transformers (DiTs) generate higher-quality images at the cost of many more parameters. Looped DiTs avoid this by running a shared group of blocks several times per sampling step. However, their sampling remains slow, since every step runs the full network, including several passes of the shared blocks. Training-free caching methods typically reuse cached results after a warm-up o...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02451v1)
-
----
-
-### 6. RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-01 · ✍️ Maksat Kengeskanov, Nina Konovalova, Ramazan Fazylov +2 more
-
-Animation of human characters and control of humanoid robots both require generative models of interaction. Generated interactions should adhere to input instructions, scene context, social norms and physical plausibility. While recent work has made great progress in human motion generation, generation of interactions remains agnostic to scene context and person-specific instructions. To address t...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02450v1)
-
----
-
-### 7. Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-01 · ✍️ Ruixiang Zhang
-
-Numerical differences between rollout and training engines introduce drift into language model reinforcement learning (RL) policy gradients. Score centering (SC) cancels this drift at the token level, where each step independently subtracts the expected score under the sampler. Sequence-level RL methods instead weight an entire response by one bounded importance ratio, enabling mixture-of-experts ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02448v1)
-
----
-
-### 8. WASD: Writing Agents Steer Dreams
-
-![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-01 · ✍️ Xi Lin, Zhixu Li, Wenqian Zhang +3 more
-
-General-purpose agents offer strong spatial and task reasoning but are too slow for closed-loop control; robotic foundation models (RFMs) act at the control rate but struggle in out-of-distribution states. Combining them is a natural choice but requires a lightweight interface for agents to reliably steer the RFM. We introduce Writing Agents Steer Dreams (WASD), which steers a World Action Model (...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02446v1)
-
----
-
-### 9. SpatialPaw: Delegating Spatial Reasoning for Fast, Lightweight Training-Free Agents
+### 14. AfterMath: Predicting 3D World Motion from Human and Robot Actions
 
 ![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-01 · ✍️ Minkyeong Jeon, Seokju Cho, Eunju Yang +9 more
+📅 2026-12-02 · ✍️ Suyu Ye, Yash Jangir, Tianmin Shu +1 more
 
-Multi-step spatial agents achieve strong 3D/4D reasoning by planning and writing tool-calling code across turns, yet this iterative loop incurs heavy multi-turn decoding and tool latency even on large models, and struggles on lightweight vision-language models (VLMs) due to unrecovered code errors, repeated perception calls, and misread visual outputs. We propose SpatialPaw, a training-free agenti...
+Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we predict how points in the scene will move. We present AfterMath, which repurposes a pretrained video diffusion backbone to ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02447v1)
-
----
-
-### 10. CoRest: Multi-View Image Restoration with Geometric Guidance
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-01 · ✍️ Yu-Ju Tsai, Lee Hsin-Ying, Ming-Hsuan Yang
-
-Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image independently overlooks details visible in other views, while generative restoration may introduce plausible content that does not match the scene. Using complementary views is challenging because viewpoint changes, partial overlap, and varying image quality make useful reference...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02445v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04328v1)
 
 ---
 
-### 11. What if ...? Interventional Resimulation of Physical Interactions from Video
+### 15. Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks
 
-![CV](https://img.shields.io/badge/cs.CV-blue)
+![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-01 · ✍️ Rui Zhang, Yuming Li, Yingbang Zang +7 more
+📅 2026-12-02 · ✍️ Shubham Sanjeev Kolhe, Jie Fu
 
-Humans can mentally rewind a physical scene to envision altered outcomes or new viewpoints. Yet existing controllable video models typically steer motion from a static frame or with 2D cues that leave ongoing momentum ambiguous, while physics-based pipelines rely on test-time 3D reconstruction or external simulators. We study physical scene resimulation from video through an end-to-end approach th...
+Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the stringent timing requirements in metric temporal logic. The problem is especially difficult when both the controller and ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02444v1)
-
----
-
-### 12. 4DAnything: Generalizable Feed-Forward 4D Reconstruction In-The-Wild
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-01 · ✍️ Nathalie Claire Chang, Yehonathan Litman, Xiaoxuan Ma +4 more
-
-We present 4DAnything, a feed-forward generative model that reconstructs complete 4D object geometry, appearance, deformation, and camera-space transformation from casually captured monocular videos. While optimization-based methods can reconstruct dynamic objects from real-world videos, they require costly per-sequence optimization; conversely, feed-forward alternatives enable efficient inference...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02443v1)
-
----
-
-### 13. Freehand: The Bitter Lesson Comes to Agent Harnesses
-
-![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-01 · ✍️ Zezi Zeng, Yuke Zhao, Muzhao Tian +7 more
-
-The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02442v1)
-
----
-
-### 14. Unified Multi-view Reconstruction and View Synthesis for Scalable Visual Geometry Learning
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-01 · ✍️ Hanzhe Hu, Shubham Tulsiani
-
-Multi-view visual geometry learning has made rapid progress, but its scalability remains limited by supervision. State-of-the-art reconstruction models typically rely on datasets with geometry and camera annotations, which are costly to obtain, while novel-view generation models similarly require calibrated multi-view data, restricting their ability to learn from raw video collections. We present ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02440v1)
-
----
-
-### 15. Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-01 · ✍️ Guian Fang, Mengsha Liu, Mike Zheng Shou
-
-Automatically generating scientific method figures requires both content faithfulness and geometric correctness. Existing approaches fall into two families: one directly produces non-editable raster images, while the other generates vector code but asks the model to predict absolute coordinates, which is where layout errors originate and where they are hardest to repair automatically. We propose A...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.02439v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.04327v1)
 
 ---
 
