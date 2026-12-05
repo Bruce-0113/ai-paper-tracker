@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-04 01:46 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-05 08:48 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-02 · ✍️ Qixin Xiao, Zhengjie Xu, Ye Li +2 more
-
-Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot comm...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04361v1)
-
----
-
-### 2. WAMderer: Spatially Grounded World-Action Model for Coherent Traversals
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-02 · ✍️ Siyoon Jin, Dahyun Chung, Deokhwa Kim +3 more
-
-Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray toke...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04359v1)
-
----
-
-### 3. Grounded Policy Learning for Computer Use Agents
-
-![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green) ![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-02 · ✍️ Hyunseo Yang, Byungwoo Jeon, Jinheon Baek +1 more
-
-Multi-modal large language models have given rise to computer use agents (CUAs) that perceive screenshots and operate real desktop applications over long horizons. However, these agents frequently take actions that are plausible for the task at hand but not grounded in the given screen. We attribute this behavior to imitation learning on human demonstrations, in which nearly every action has its i...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04357v1)
-
----
-
-### 4. LoP3R: Long Sequence Panoramic 3D Reconstruction
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-02 · ✍️ Mungyeom Kim, Jahyeok Koo, Jongmin Lee +6 more
-
-Panoramic cameras capture the full $360^\circ$ surroundings in a single shot, allowing large environments to be scanned efficiently as long panoramic sequences. Existing methods reconstruct such sequences by projecting each panorama into perspective views and processing them in short chunks with feed-forward geometry transformers. However, they either ignore the fact that views from the same panor...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04356v1)
-
----
-
-### 5. Rover: Interaction-Preserving Video Reshooting
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-02 · ✍️ Chaoyue Song, Tianshi Cao, Kangxue Yin +6 more
-
-Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We present Rover for interaction-preserving video reshooting. Our approach distills interaction and dynamics priors from a p...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04354v1)
-
----
-
-### 6. FLIP: Fast and Accurate Global Lipschitz Estimation for Large Feedforward Networks
-
-![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-02 · ✍️ Hongbo Chen, Zihao Ren
-
-The Lipschitz constant of neural networks is widely used in robustness, control, generalization bounds, and training stability. As modern neural networks continue to scale, existing methods for Lipschitz estimation are either very time-consuming or overly loose. In this work, we focus on both fast and accurate Lipschitz estimation for large feedforward neural networks. We first reformulate the wel...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04353v1)
-
----
-
-### 7. ActiveBench: Benchmarking Indoor Active Reconstruction in a World That Does Not Wait
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-02 · ✍️ Liming Kuang, Yordanka Velikova, Luca Collorone +3 more
-
-Active 3D reconstruction has advanced quickly, yet most methods are developed and compared under favorable assumptions about the environment, sensing, and the clock: scenes are static with known bounds, camera poses and depth are provided, and budgets omit in-place rotation or planning time. However, in deployment, how a method spends its time matters as much as how it selects views. We introduce ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04350v1)
-
----
-
-### 8. Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-02 · ✍️ Woojeong Jin, Ho-Deok Jang, Inwoong Lee +4 more
-
-Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expre...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04349v1)
-
----
-
-### 9. Double Conditioning Architecture: A Hybrid Neural Approach for Refining Multi-Horizon Demand Forecasts
-
-![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-02 · ✍️ Adolfo Gonzalez, Victor Parada
-
-Multi-horizon demand forecasting presents challenges related to temporal accuracy and cumulative demand volume estimation, even when forecasts are already available. This study proposes Double Conditioning Architecture (DCA), a hybrid and modular neural architecture designed to refine existing forecasts through double conditioning, volumetric adjustment, and deviation control relative to an extern...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04348v1)
-
----
-
-### 10. TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-02 · ✍️ Duochao Shi, Weijie Wang, Donny Y. Chen +5 more
-
-Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT-Drive, a local-to-global framework tailored to this structure: views synchronize...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04347v1)
-
----
-
-### 11. SpatialDarwin: Harness Evolution for Spatial Reasoning
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-02 · ✍️ Shwetha Ram, Fabian Caba Heilbron, Pankaj Nathani
-
-Spatial reasoning remains challenging for frontier vision-language models (VLMs). Recent hand-designed harnesses substantially improve spatial reasoning, suggesting that much of the gap is procedural, not perceptual: the model often sees the right evidence but combines it wrongly. We study whether autonomous harness evolution, which has improved other reasoning-heavy tasks, can close this gap, and...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04338v1)
-
----
-
-### 12. Inferring cognitive profiles with cognition-conditioned deep inverse planning
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-02 · ✍️ Sounak Banerjee, Deepak Edakkattil Gopinath, Bonnie Yang +4 more
-
-Bounded rationality proposes that humans think and act as best they can given limited cognitive resources. For example, to solve complex problems, people routinely engage in subtasking, in which they chain together solutions to simpler subtasks. But the boundedly rational solution to a task depends on a person's cognitive profile, the individual factors that determine what they find rewarding or c...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04336v1)
-
----
-
-### 13. Native Autoregressive Few-step Video Diffusion Model
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-02 · ✍️ Haoyu Wu, Weiyang Jin, Sijin Chen +7 more
-
-We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional pretrained model, requiring an additional ODE-init stage to bridge the gap between bidirectional and AR models, yielding subopti...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04334v1)
-
----
-
-### 14. AfterMath: Predicting 3D World Motion from Human and Robot Actions
+### 1. Agentic Geometric Perception
 
 ![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-02 · ✍️ Suyu Ye, Yash Jangir, Tianmin Shu +1 more
+📅 2026-12-03 · ✍️ Seokju Cho, Chan Hee Song, Abhishek Badki +13 more
 
-Anticipating how the world will respond to our actions is a central aspect of physical intelligence. We study this problem through action-conditioned 3D point trajectory prediction: given an initial image, its 3D pointmap, and a sequence of intended human or robot motions, we predict how points in the scene will move. We present AfterMath, which repurposes a pretrained video diffusion backbone to ...
+AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and r...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04328v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06322v1)
 
 ---
 
-### 15. Actor-Critic Neural Control Barrier Functions for Metric Temporal Logic Tasks
+### 2. Linear? Representation? Hypothesis?
 
-![AI](https://img.shields.io/badge/cs.AI-orange)
+![CL](https://img.shields.io/badge/cs.CL-green)
 
-📅 2026-12-02 · ✍️ Shubham Sanjeev Kolhe, Jie Fu
+📅 2026-12-03 · ✍️ Benjamin Heinzerling, Kentaro Inui
 
-Recent works have developed control barrier function (CBF) based methods for enforcing safety and temporal constraints in robotic systems. However, synthesizing feedback controllers for nonlinear systems under metric temporal logic specifications remains challenging, due to the stringent timing requirements in metric temporal logic. The problem is especially difficult when both the controller and ...
+Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH p...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.04327v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06321v1)
+
+---
+
+### 3. EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-03 · ✍️ Wataru Ikeda, Ryosuke Hori, Mariko Isogawa +1 more
+
+Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal resolution and illumination robustness; however, visual-only modalities remain inherently vulnerable to...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06320v1)
+
+---
+
+### 4. Learning to Learn Experiential Knowledge
+
+![CL](https://img.shields.io/badge/cs.CL-green) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-03 · ✍️ Tong Chen, Teng Xiao, Mohan Cao +5 more
+
+Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures t...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06319v1)
+
+---
+
+### 5. LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-03 · ✍️ Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang +3 more
+
+Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this pr...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06318v1)
+
+---
+
+### 6. LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-03 · ✍️ Haodi Weng, Bohan Li, Tong Zhao +6 more
+
+End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06316v1)
+
+---
+
+### 7. ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-03 · ✍️ Ziqi Ye, Zepeng Xin, Zhen Zou +15 more
+
+Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at $4096\times4096$ poses substantial spatial-conditioning and attenti...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06315v1)
+
+---
+
+### 8. ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-03 · ✍️ Yusuf Dalva, Arpit Bansal, Ashwini Pokle +2 more
+
+Training generative vision models natively across multiple resolutions and aspect ratios is costly with standard patch-based tokenizers. The visual token count grows linearly with image area, while the cost of computing self-attention scores in a diffusion transformer (DiT) grows quadratically with token count. We introduce ScaleTok, a continuous visual tokenizer that decouples latent sequence len...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06314v1)
+
+---
+
+### 9. Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-03 · ✍️ Jerry Xiong, Ying Shen, Ismini Lourentzou
+
+Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we ...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06312v1)
+
+---
+
+### 10. Sphere Encoders for One-Step Text-to-Image Generation
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-03 · ✍️ Ruchit Rawal, Menglin Jia, Kaiyu Yue +1 more
+
+One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual enc...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06311v1)
+
+---
+
+### 11. Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-03 · ✍️ Hao Phung, Matan Levy, Kfir Aberman +1 more
+
+Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesize...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06310v1)
+
+---
+
+### 12. Introspective Features for Failure Prediction in Vision-Language-Action Models
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-03 · ✍️ Ziyao Shangguan, Ann Song, Tesca Fitzgerald
+
+Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can s...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06308v1)
+
+---
+
+### 13. Low-entanglement tensor-network reservoir computing with memory provided by width
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-03 · ✍️ Ryo Sakai, Kohei Suzuki
+
+We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which foll...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06309v1)
+
+---
+
+### 14. DexNDF: Object-Aware Geometric Dexterous Hand Priors
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-03 · ✍️ Zuhao Liu, Tolga Birdal
+
+Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a share...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06306v1)
+
+---
+
+### 15. Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-03 · ✍️ Ryo Sakai, Yu Yamashiro
+
+We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a different...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.06305v1)
 
 ---
 
