@@ -1,0 +1,299 @@
+{
+  "updated": "2026-12-07T09:29:42.858431+00:00",
+  "papers": [
+    {
+      "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
+      "url": "http://arxiv.org/abs/2612.07985v1",
+      "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leavin",
+      "authors": [
+        "Dingxi Zhang",
+        "Alexey Gavryushin",
+        "Bernt Schiele",
+        "Marc Pollefeys",
+        "Haofei Xu"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+      "url": "http://arxiv.org/abs/2612.07984v1",
+      "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final pred",
+      "authors": [
+        "George Stoica",
+        "Yashas Samaga",
+        "Ali Farhadi",
+        "Ranjay Krishna",
+        "Judy Hoffman"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction",
+      "url": "http://arxiv.org/abs/2612.07983v1",
+      "summary": "Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a train",
+      "authors": [
+        "Jaehyeok Kim",
+        "Dan Xu"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    {
+      "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+      "url": "http://arxiv.org/abs/2612.07981v1",
+      "summary": "Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. ",
+      "authors": [
+        "Qiushi Lyu",
+        "Qianlan Yang",
+        "Ziqi Pang",
+        "Dongxu Li",
+        "Wentao Wu",
+        "Aleksei Timofeev",
+        "Zhe Gan",
+        "Yu-Xiong Wang",
+        "Liang-Yan Gui"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "url": "http://arxiv.org/abs/2612.07980v1",
+      "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predicti",
+      "authors": [
+        "Jaden Park",
+        "Yiqun Mei",
+        "Yong Jae Lee",
+        "Shraman Pramanick"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.RO",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Re-Aim: Correcting Trajectory Drift in Frozen Video World Models",
+      "url": "http://arxiv.org/abs/2612.07976v1",
+      "summary": "Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in fr",
+      "authors": [
+        "Alican Karaomer",
+        "Yordanka Velikova",
+        "Liming Kuang",
+        "Luca Collorone",
+        "Sarah Parisot",
+        "Mert Kiray",
+        "Weihang Li",
+        "HyunJun Jung",
+        "Benjamin Busam"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation",
+      "url": "http://arxiv.org/abs/2612.07968v1",
+      "summary": "An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does physically deleting that source improve the synthesized target? We introduce Quality-Conditional Set Intervention (QCSI), defining source reliability as the signed fidelity gain of physical deletion and ",
+      "authors": [
+        "Feng Yuan",
+        "Dingdu Hu",
+        "Xi Xuan",
+        "Menglei Hua",
+        "Lanfeng Wang",
+        "Haoyue Li",
+        "Guoping Luo",
+        "Yuehua Ye",
+        "Xin Gao"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "A Simple World Action Model",
+      "url": "http://arxiv.org/abs/2612.07966v1",
+      "summary": "World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good p",
+      "authors": [
+        "Haodong Li",
+        "Shaoteng Liu",
+        "Wei Huang",
+        "Tianyu Wang",
+        "Chongjian Ge",
+        "Shuai Yang",
+        "Chenzhi Liu",
+        "Zanyi Wang",
+        "Xi Chen",
+        "Xiaojuan Qi",
+        "Yukang Chen",
+        "Zhe Lin",
+        "Manmohan Chandraker"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Manifold-Weighted Neural Networks",
+      "url": "http://arxiv.org/abs/2612.07950v1",
+      "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified",
+      "authors": [
+        "Junyu Ren",
+        "Lek-Heng Lim"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.LG",
+        "cs.NE"
+      ]
+    },
+    {
+      "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
+      "url": "http://arxiv.org/abs/2612.07945v1",
+      "summary": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doin",
+      "authors": [
+        "Heyuan Li",
+        "Xiaoning Huang",
+        "Shujian Yu",
+        "Fan Yang",
+        "Xiao Cao",
+        "Haolin Liu",
+        "Chunchao Guo",
+        "Yuda Qiu",
+        "Xiaoguang Han"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ]
+    },
+    {
+      "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+      "url": "http://arxiv.org/abs/2612.07943v1",
+      "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering",
+      "authors": [
+        "Raphaël Couronné",
+        "Nicolas Berkouk",
+        "Benoît Marion",
+        "Javier Rojas Balderrama",
+        "Aurélien Bellet",
+        "Antoine Boutet",
+        "Patrick Bordes",
+        "Tudor Cebere",
+        "Nicolas Charbonnier",
+        "Mathieu Dagréou",
+        "Thomas Darricau",
+        "Gohar Dashyan",
+        "Romain Darous",
+        "Gaspard Defréville",
+        "Cédric Eichler",
+        "Micha Gorelick",
+        "Corentin Larroche",
+        "Lucas Magnana",
+        "Hugo Mania",
+        "Mohamed Maouche",
+        "Hanene Brachemi Meftah",
+        "César Pichon",
+        "Tom Seimandi",
+        "Lucas Serrano"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CR",
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+      "url": "http://arxiv.org/abs/2612.07941v1",
+      "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-orient",
+      "authors": [
+        "Dongwon Kim",
+        "Yeho Gwon",
+        "Gawon Seo",
+        "Ying Wang",
+        "Gaoyue Zhou",
+        "Jeany Son",
+        "Suha Kwak"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ]
+    },
+    {
+      "title": "An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision",
+      "url": "http://arxiv.org/abs/2612.07933v1",
+      "summary": "Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We propose a compositional clinical ontology that organizes varied report descriptions into structured clinical knowledge at multiple levels of granularity. The onto",
+      "authors": [
+        "Han Liu",
+        "Bogdan Georgescu",
+        "Pranjal Sahu",
+        "Michael Baumgartner",
+        "Ramona Muecke",
+        "Ankith Guruprasad",
+        "Eli Gibson",
+        "Ingo Schmuecking",
+        "Sasa Grbic",
+        "Dorin Comaniciu"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout",
+      "url": "http://arxiv.org/abs/2612.07931v1",
+      "summary": "Robotic fruit harvesting requires accurate fruit pose estimation to support target selection and detachment. Existing detector-based approaches rely on predefined fruit regions, while general-purpose multi-instance pose estimators are not tailored to fruit geometry. This paper presents FruitPoseFormer, a detector-free framework for jointly detecting fruit instances and estimating their keypoints d",
+      "authors": [
+        "Al Bashir",
+        "Razia Sultana Rimi",
+        "Partho Ghose",
+        "Robert G. Hardin",
+        "Joshua Peeples",
+        "Azlan Zahid"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains",
+      "url": "http://arxiv.org/abs/2612.07930v1",
+      "summary": "Perception in harsh robotics domains, including low-altitude aerial, underwater, and space, relies increasingly on multi-band sensors, yet the spectral signal is routinely discarded at the tracking stage. We argue this is a missed opportunity: material-dependent reflectance differences that are invisible in RGB imagery persist even when targets subtend only 10--20 pixels, making them the most reli",
+      "authors": [
+        "Leandro Di Bella",
+        "Joseph Mimassi",
+        "Leon Denis",
+        "Adrian Munteanu"
+      ],
+      "published": "2026-12-04",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    }
+  ]
+}

@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-06 08:34 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-07 09:29 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. Agentic Geometric Perception
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-03 · ✍️ Seokju Cho, Chan Hee Song, Abhishek Badki +13 more
-
-AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and r...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06322v1)
-
----
-
-### 2. Linear? Representation? Hypothesis?
-
-![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-03 · ✍️ Benjamin Heinzerling, Kentaro Inui
-
-Uses of the linear representation hypothesis (LRH) combine different, often implicit assumptions about what "linear" and "representation" mean, yielding hypotheses with distinct empirical claims. Building on prior work, we develop a framework that organizes these claims into seven categories and defines assessment criteria for each. Applying these criteria clarifies when studies invoking the LRH p...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06321v1)
-
----
-
-### 3. EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture
+### 1. StereoViT: Stereo Vision Transformer for Robust Robot Manipulation
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-03 · ✍️ Wataru Ikeda, Ryosuke Hori, Mariko Isogawa +1 more
+📅 2026-12-04 · ✍️ Dingxi Zhang, Alexey Gavryushin, Bernt Schiele +2 more
 
-Egocentric 3D human motion capture is a fundamental and challenging problem. While RGB-based methods achieve high accuracy under favorable conditions, they degrade during fast movements, low-light conditions and severe occlusions. Alternative visual sensors like event cameras offer high temporal resolution and illumination robustness; however, visual-only modalities remain inherently vulnerable to...
+Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leavin...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06320v1)
-
----
-
-### 4. Learning to Learn Experiential Knowledge
-
-![CL](https://img.shields.io/badge/cs.CL-green) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-03 · ✍️ Tong Chen, Teng Xiao, Mohan Cao +5 more
-
-Language models remain limited at improving across a stream of tasks by learning from experience. We study experiential knowledge accumulation: converting earlier task trajectories into reusable knowledge in free-form text that improves performance on later tasks. Although memory harnesses and workflows are effective, they are insufficient alone: models often fail to abstract rules or procedures t...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06319v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07985v1)
 
 ---
 
-### 5. LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration
+### 2. Predicting Final Model Behavior with Function Coordinates is Feasible
 
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
+![LG](https://img.shields.io/badge/cs.LG-purple) ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-03 · ✍️ Mian-Heng Shan, Cheng-De Fan, Cheng-Yu Yang +3 more
+📅 2026-12-04 · ✍️ George Stoica, Yashas Samaga, Ali Farhadi +2 more
 
-Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this pr...
+Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or loss, but these metrics provide an incomplete picture of how a model will behave on individual examples. We introduce the problem of function-space endpoint forecasting: estimating a model's final pred...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06318v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07984v1)
 
 ---
 
-### 6. LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers
+### 3. ReGIC: Reciprocal Geometry Guidance with Image-Layer Coupling for Physically Stable Single-Image Amodal Scene Reconstruction
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-03 · ✍️ Haodi Weng, Bohan Li, Tong Zhao +6 more
+📅 2026-12-04 · ✍️ Jaehyeok Kim, Dan Xu
 
-End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based...
+Single-image amodal scene reconstruction requires complete object shapes that remain faithful to the observation and compatible with their surroundings. Independently generated shapes can exhibit geometric incompatibilities that pose and scale alignment alone cannot resolve, while monocular estimates can misrepresent the relative structure of partially occluded objects. We introduce ReGIC, a train...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06316v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07983v1)
 
 ---
 
-### 7. ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation
+### 4. PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-03 · ✍️ Ziqi Ye, Zepeng Xin, Zhen Zou +15 more
+📅 2026-12-04 · ✍️ Qiushi Lyu, Qianlan Yang, Ziqi Pang +6 more
 
-Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate semantic layouts, and long-range spatial context, yet pixel-aligned control at $4096\times4096$ poses substantial spatial-conditioning and attenti...
+Streaming long-video understanding is a realistic setting for always-on video assistants, where visual input arrives continuously and users may ask questions at arbitrary times. We study streaming long-video question understanding (QA) under a unified temporal formulation in which multiple questions are revealed over time and may concern the past, present, or future relative to their query times. ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06315v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07981v1)
 
 ---
 
-### 8. ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?
+### 5. AOPSI: Assisted On-Policy Self-Improvement for World Action Models
+
+![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-04 · ✍️ Jaden Park, Yiqun Mei, Yong Jae Lee +1 more
+
+Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predicti...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07980v1)
+
+---
+
+### 6. Re-Aim: Correcting Trajectory Drift in Frozen Video World Models
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-03 · ✍️ Yusuf Dalva, Arpit Bansal, Ashwini Pokle +2 more
+📅 2026-12-04 · ✍️ Alican Karaomer, Yordanka Velikova, Liming Kuang +6 more
 
-Training generative vision models natively across multiple resolutions and aspect ratios is costly with standard patch-based tokenizers. The visual token count grows linearly with image area, while the cost of computing self-attention scores in a diffusion transformer (DiT) grows quadratically with token count. We introduce ScaleTok, a continuous visual tokenizer that decouples latent sequence len...
+Camera-controlled video world models enable long-horizon scene exploration, yet their realized camera trajectories can drift substantially from the commanded ones. Standard trajectory alignment can obscure this drift, masking 75 to 95 percent of the position error across six released models. We introduce Re-Aim, a training-free, plug-and-play closed-loop controller that corrects camera drift in fr...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06314v1)
-
----
-
-### 9. Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-03 · ✍️ Jerry Xiong, Ying Shen, Ismini Lourentzou
-
-Autoregressive video diffusion has emerged as a promising approach for training expressive world models which can simulate complex interactions in dynamic environments. However, existing video diffusion models are typically highly expensive to train, which can often limit open-source research to fine-tuning of existing models or inference-time approaches with limited flexibility. In this work, we ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06312v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07976v1)
 
 ---
 
-### 10. Sphere Encoders for One-Step Text-to-Image Generation
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-03 · ✍️ Ruchit Rawal, Menglin Jia, Kaiyu Yue +1 more
-
-One-step text-to-image generators are typically distilled or fine-tuned from pretrained multi-step diffusion models, as training them from scratch remains challenging. Sphere encoders are an emerging alternative to diffusion that natively support fast, single-step generation. We extend the sphere approach to text-to-image generation while leveraging the latent space of a standard frozen visual enc...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06311v1)
-
----
-
-### 11. Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing
+### 7. To Keep or to Drop? Quality-Conditional Set Intervention for Multimodal Generation
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-03 · ✍️ Hao Phung, Matan Levy, Kfir Aberman +1 more
+📅 2026-12-04 · ✍️ Feng Yuan, Dingdu Hu, Xi Xuan +6 more
 
-Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesize...
+An available source can degrade a multimodal generator rather than help it, yet prior work mostly treats reliability via soft weighting or input scoring rather than a counterfactual question: does physically deleting that source improve the synthesized target? We introduce Quality-Conditional Set Intervention (QCSI), defining source reliability as the signed fidelity gain of physical deletion and ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06310v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07968v1)
 
 ---
 
-### 12. Introspective Features for Failure Prediction in Vision-Language-Action Models
+### 8. A Simple World Action Model
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-04 · ✍️ Haodong Li, Shaoteng Liu, Wei Huang +10 more
+
+World action models (WAMs) use visual world modeling to guide action prediction from current observations. In the setting of next-action-chunk prediction on tasks seen during training, existing WAMs often use downstream visual fine-tuning, future imagination, and iterative action denoising to turn pretrained vision models into robot policies. But are these mechanisms necessary? We show that good p...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07966v1)
+
+---
+
+### 9. Manifold-Weighted Neural Networks
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-04 · ✍️ Junyu Ren, Lek-Heng Lim
+
+We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group actions and are embedded in an ambient space of matrices. We present a catalog of such manifolds, one that includes many well-known manifolds in geometry and physics, and that is complete in a qualified...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07950v1)
+
+---
+
+### 10. CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-04 · ✍️ Heyuan Li, Xiaoning Huang, Shujian Yu +6 more
+
+Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doin...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07945v1)
+
+---
+
+### 11. PANAME: An Open-Source Library for Evaluating the Privacy of AI Models
 
 ![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-12-03 · ✍️ Ziyao Shangguan, Ann Song, Tesca Fitzgerald
+📅 2026-12-04 · ✍️ Raphaël Couronné, Nicolas Berkouk, Benoît Marion +21 more
 
-Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can s...
+We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, supporting models accessed locally or remotely through APIs, across different frameworks and tasks. Currently, it implements extraction methods such as membership inference and data reconstruction, covering...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06308v1)
-
----
-
-### 13. Low-entanglement tensor-network reservoir computing with memory provided by width
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-03 · ✍️ Ryo Sakai, Kohei Suzuki
-
-We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which foll...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06309v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07943v1)
 
 ---
 
-### 14. DexNDF: Object-Aware Geometric Dexterous Hand Priors
+### 12. Denoising Predictive Coding: End-to-End Generative World Models
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-04 · ✍️ Dongwon Kim, Yeho Gwon, Gawon Seo +4 more
+
+World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-orient...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07941v1)
+
+---
+
+### 13. An Ontology-Guided Chest CT Foundation Model with Large-Scale Radiology Report Supervision
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-03 · ✍️ Zuhao Liu, Tolga Birdal
+📅 2026-12-04 · ✍️ Han Liu, Bogdan Georgescu, Pranjal Sahu +7 more
 
-Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a share...
+Routine radiology reports offer abundant supervision for medical foundation models (FMs). However, free-text reports vary in wording and structure, while alignment between images and full reports leaves finer clinical detail implicit. We propose a compositional clinical ontology that organizes varied report descriptions into structured clinical knowledge at multiple levels of granularity. The onto...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06306v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07933v1)
 
 ---
 
-### 15. Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information
+### 14. FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout
 
-![LG](https://img.shields.io/badge/cs.LG-purple)
+![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-03 · ✍️ Ryo Sakai, Yu Yamashiro
+📅 2026-12-04 · ✍️ Al Bashir, Razia Sultana Rimi, Partho Ghose +3 more
 
-We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a different...
+Robotic fruit harvesting requires accurate fruit pose estimation to support target selection and detachment. Existing detector-based approaches rely on predefined fruit regions, while general-purpose multi-instance pose estimators are not tailored to fruit geometry. This paper presents FruitPoseFormer, a detector-free framework for jointly detecting fruit instances and estimating their keypoints d...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.06305v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07931v1)
+
+---
+
+### 15. Spectral-Aware Multi-Object Tracking in Harsh Aerial Perception Domains
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-04 · ✍️ Leandro Di Bella, Joseph Mimassi, Leon Denis +1 more
+
+Perception in harsh robotics domains, including low-altitude aerial, underwater, and space, relies increasingly on multi-band sensors, yet the spectral signal is routinely discarded at the tracking stage. We argue this is a missed opportunity: material-dependent reflectance differences that are invisible in RGB imagery persist even when targets subtend only 10--20 pixels, making them the most reli...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.07930v1)
 
 ---
 
