@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-08 11:40 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-09 12:22 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-07 · ✍️ Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik +1 more
-
-Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, and latency against animation quality. We propose EVATalk, which builds on the Empirical Variational ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11716v1)
-
----
-
-### 2. PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-07 · ✍️ Yujie Guo, Lingteng Qiu, Yihui Yang +4 more
-
-On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconstruct scenes by predicting Gaussian representations aligned with individual input observations, such as views or timesteps. This observation-wise discrete prediction prevents them f...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11717v1)
-
----
-
-### 3. LoopViM: Looped Visual Memory Transformer
+### 1. Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-07 · ✍️ Xingyu Chen, Yue Chen, Huachen Gao +3 more
+📅 2026-12-08 · ✍️ Byungjun Kim, Hyunsoo Cha, Shengze Wang +3 more
 
-Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory p...
+When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator pro...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11715v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13701v1)
 
 ---
 
-### 4. Code Any Shape: Feedforward 3D Program Generation from a Single Image
+### 2. WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-07 · ✍️ Zehan Zheng, Wei Cao, Chenlong Wang +6 more
+📅 2026-12-08 · ✍️ Mengting Chen, Zuan Gao, Taihang Hu +11 more
 
-Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanic...
+Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training tripl...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11712v1)
-
----
-
-### 5. Action Decision Models for Computer Use
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-07 · ✍️ Zixian Ma, Piotr Teterwak, David An +11 more
-
-Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A teacher uses privileged lookahead to compare short continuations of competing actions; a student learns these preferences from the current observation and interaction history alone...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11711v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13700v1)
 
 ---
 
-### 6. How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-07 · ✍️ Shantanu Jaiswal, Mihir Prabhudesai, Nikash Bhardwaj +5 more
-
-Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction,...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11710v1)
-
----
-
-### 7. WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild
+### 3. TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-07 · ✍️ Shihao Wang, Zhiyuan Qi, Xinyu Wei +5 more
+📅 2026-12-08 · ✍️ Xiaoyu Liu, Yongdong Luo, Yuhao Chen +6 more
 
-Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or co...
+Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely unteste...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11709v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13699v1)
 
 ---
 
-### 8. Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation
+### 4. GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-07 · ✍️ Zixiang Zhao, Yanfei Gong, Hyojun Go +2 more
+📅 2026-12-08 · ✍️ Yunshan Li, Runyi Yang, Qiaoyu Zhu +3 more
 
-Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated reconstruction and differentiation costs. We propose PALA (Physics-first, Aesthetics-Later Alignment), a framework that rea...
+An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection exp...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11706v1)
-
----
-
-### 9. Data-Aware Inductive Miner (Extended Version)
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-07 · ✍️ Margarida Ferreira, Inês Lynce, Ruben Martins +1 more
-
-Modeling and analyzing data-dependent dynamic systems is a fundamental problem in AI, with applications spanning planning, verification, business process management, and process mining. A central task in this setting is process discovery, which aims at automatically synthesizing symbolic process models from execution traces. Algorithms used in practice reconstruct control flow accurately but eithe...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11704v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13697v1)
 
 ---
 
-### 10. WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-07 · ✍️ Chaofan Luo, Zihao Yang, Wangbo Yu +7 more
-
-Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, exis...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11702v1)
-
----
-
-### 11. Parallel Instance Decoding for Language-Guided Localization in Aerial Images
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-07 · ✍️ Shubham Patle, Muhammad Zaigham Zaheer, Mustansar Fiaz +3 more
-
-Earth observation (EO) localization is challenging due to large scene sizes, complex backgrounds, large variations in object scale and varying numbers of target objects. Existing remote-sensing vision-language models (RSVLMs) typically perform localization tasks, such as grounding, detection, and pointing by autoregressively generating bounding-box coordinates. As the object count increases, this ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11701v1)
-
----
-
-### 12. Fantastic Tokens and Where to Edit Them: Fast, Faithful Editing with Sparse Edit Maps
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-07 · ✍️ Chih-Hao Lin, Jin Huang, Haoxiang Li +1 more
-
-Image and video editors regenerate every token, even for a local edit, so unedited content drifts and every edit pays the cost of a whole new image. We find that a local edit lives in a few latent tokens: pasting only these tokens into the input latent preserves the edit and leaves everything else intact. Inspired by this, we present Revelio, which edits only the tokens that should change. A map p...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11698v1)
-
----
-
-### 13. Imitation Imports a Teacher's Mistakes; Selection Entrenches the Student's Own
-
-![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-07 · ✍️ Liang Yue, Lekai Chen, Alvaro Velasquez +2 more
-
-When one model learns from another, what crosses between them? Correct answers cannot say, because an imported answer looks like one the student already knew. A teacher's mistakes can: each is a tracer with a known owner. We follow teachers' natural mistakes through three routes of post-training (distilling the teacher's reasoning, fine-tuning on the student's own samples that reach the teacher's ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11691v1)
-
----
-
-### 14. Credit Without Context: Rethinking Execution Accuracy in Retrieval-Augmented Text-to-SQL
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-07 · ✍️ Arjun Rao, Nishant Gopinath
-
-Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifi...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11688v1)
-
----
-
-### 15. MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding
+### 5. AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent
 
 ![CL](https://img.shields.io/badge/cs.CL-green) ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-07 · ✍️ Amir Aghdam, Shawn Bonk, Mahdi Alizadeh
+📅 2026-12-08 · ✍️ Jiaqi Li, Yutong Bian, Yanglin Zhang +7 more
 
-Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LLM) reasoning in an executable knowledge graph compiled from coding guidelines. The LLM acts as an ag...
+We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.11687v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13684v1)
+
+---
+
+### 6. Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-08 · ✍️ Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra +1 more
+
+Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, m...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13678v1)
+
+---
+
+### 7. OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents
+
+![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-08 · ✍️ Yaoyin Zhang, Chongjun Tu, Zhibo Wang +4 more
+
+As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13675v1)
+
+---
+
+### 8. Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-08 · ✍️ Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis
+
+AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13673v1)
+
+---
+
+### 9. Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-08 · ✍️ Mina Mikhael
+
+Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against ...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13667v1)
+
+---
+
+### 10. Why Does Deep Learning Generalize? Coherent Fitting
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-08 · ✍️ Takuo Hamaguchi
+
+Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To esta...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13660v1)
+
+---
+
+### 11. A standardized schema for automated meta-analysis of white-matter tracts literature
+
+![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-08 · ✍️ Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh +1 more
+
+Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder au...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13658v1)
+
+---
+
+### 12. Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-08 · ✍️ Yong Sheng Koay, Thorsten Glüsenkamp, Stefano Moretti +1 more
+
+Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately ...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13657v1)
+
+---
+
+### 13. When Early Offline Evaluation Rejects Better Conversion Models
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-08 · ✍️ Zhe Dong
+
+Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout windows, yet a comparison one day after each window rejected it...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13650v1)
+
+---
+
+### 14. Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-08 · ✍️ Sweta Jena, Shruthi Muthukumar, Adithya Casichetty Addepalli +4 more
+
+Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE)...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13645v1)
+
+---
+
+### 15. The $G$--Equivariant Gromov--Wasserstein distance
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-08 · ✍️ Facundo Mémoli, Tom Needham, Trung Nghia Nguyen
+
+For $p\in[1,\infty]$, we introduce the $G$--Equivariant Gromov--Wasserstein distance on metric measure spaces with a continuous $G$--action of a fixed topological group $G$ and a $G$--invariant probability measure, by restricting the Gromov--Wasserstein problem to couplings invariant under the diagonal $G$--action. We establish attainment and metricity up to $G$--isomorphism, study its geometric a...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.13644v1)
 
 ---
 
