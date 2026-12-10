@@ -1,119 +1,93 @@
 {
-  "updated": "2026-12-09T12:22:44.152692+00:00",
+  "updated": "2026-12-10T15:05:15.158974+00:00",
   "papers": [
     {
-      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
-      "url": "http://arxiv.org/abs/2612.13701v1",
-      "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator pro",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "url": "http://arxiv.org/abs/2612.15491v1",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propo",
       "authors": [
-        "Byungjun Kim",
-        "Hyunsoo Cha",
-        "Shengze Wang",
-        "Alex Trevithick",
-        "Shalini De Mello",
-        "Hanbyul Joo"
+        "Yunjae Won",
+        "Hyeonbin Hwang",
+        "Minjoon Seo",
+        "Seong Joon Oh"
       ],
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-      "url": "http://arxiv.org/abs/2612.13700v1",
-      "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training tripl",
-      "authors": [
-        "Mengting Chen",
-        "Zuan Gao",
-        "Taihang Hu",
-        "Yefeng Shen",
-        "Xingjian Wang",
-        "Zhao Wang",
-        "Zhengtao Wu",
-        "Hao Yan",
-        "Ge Wu",
-        "Hao Sun",
-        "Tao Liu",
-        "Yaqi Cai",
-        "Wei Li",
-        "Bo Zheng"
-      ],
-      "published": "2026-12-08",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "TWMI-Bench: Benchmarking Active Visual Agents across Multiple Images",
-      "url": "http://arxiv.org/abs/2612.13699v1",
-      "summary": "Multimodal large language models are evolving from passive visual perceivers into active visual agents that transform images with tools or code, a paradigm known as Think-with-Images (TWI). However, existing evaluations largely center on a single focal image, use small fixed tool inventories, and provide rigid process supervision, leaving coordinated visual operations across images largely unteste",
-      "authors": [
-        "Xiaoyu Liu",
-        "Yongdong Luo",
-        "Yuhao Chen",
-        "YiFan Zhang",
-        "Minghua Wu",
-        "Xiawu Zheng",
-        "Yibo Hu",
-        "Meiguang Jin",
-        "Chaoyou Fu"
-      ],
-      "published": "2026-12-08",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "GeoCompass: A Camera-Aware Geometric VLM for Spatial Perception and Reasoning",
-      "url": "http://arxiv.org/abs/2612.13697v1",
-      "summary": "An image records a projection of a three-dimensional scene, so the apparent positions and sizes of objects depend jointly on scene structure and camera configuration. Viewing geometry therefore provides a common reference for reconstructing the scene and reasoning about its spatial relationships. We introduce GeoCompass, a camera-aware geometric vision-language model that makes this connection exp",
-      "authors": [
-        "Yunshan Li",
-        "Runyi Yang",
-        "Qiaoyu Zhu",
-        "Zihao Yan",
-        "Zhongang Qi",
-        "Kanzhi Wu"
-      ],
-      "published": "2026-12-08",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "url": "http://arxiv.org/abs/2612.13684v1",
-      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and tool calls while letting users hear progress, interrupt, or steer ongoing tasks. Our data and models ",
-      "authors": [
-        "Jiaqi Li",
-        "Yutong Bian",
-        "Yanglin Zhang",
-        "Zihao Wang",
-        "Wancheng Niu",
-        "Luoyuan Zhang",
-        "Junjie Ma",
-        "Yingda Shen",
-        "Yuxiang Wang",
-        "Zhizheng Wu"
-      ],
-      "published": "2026-12-08",
-      "categories": [
-        "cs.CL",
+        "cs.LG",
         "cs.AI",
-        "cs.SD"
+        "cs.CL"
       ]
     },
     {
-      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "url": "http://arxiv.org/abs/2612.13678v1",
-      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We argue that a control representation should (i) encode multiple factors (such as identity, location, m",
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "url": "http://arxiv.org/abs/2612.15490v1",
+      "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-i",
       "authors": [
-        "Niladri Shekhar Dutt",
-        "Hyeonho Jeong",
-        "Niloy J. Mitra",
-        "Jakub Fiser"
+        "Xuyi Yang",
+        "Xiaohan Wang",
+        "Wenhao Zhang",
+        "Chenlong Wang",
+        "Ziyu Xu",
+        "Hohin Kwan",
+        "Zheng Ji",
+        "Songlin Yang",
+        "Anyi Rao"
       ],
-      "published": "2026-12-08",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "url": "http://arxiv.org/abs/2612.15489v1",
+      "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and ti",
+      "authors": [
+        "Thao Nguyen",
+        "Viet Nguyen",
+        "Krishna Kumar Singh",
+        "Eli Shechtman",
+        "Alexei A. Efros",
+        "Yong Jae Lee",
+        "Yuheng Li"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "On the science of autonomous research and discovery I",
+      "url": "http://arxiv.org/abs/2612.15488v1",
+      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoreti",
+      "authors": [
+        "Tianze Jiang",
+        "Dayal Singh Kalra",
+        "Dhruva Karkada",
+        "Ethan Lake",
+        "Noam Levi",
+        "Boris Shigida",
+        "Sanae Lotfi",
+        "Andrey Gromov"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cond-mat.dis-nn",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    {
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "url": "http://arxiv.org/abs/2612.15487v1",
+      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In",
+      "authors": [
+        "Congrong Xu",
+        "Siyuan Bian",
+        "Jun Gao"
+      ],
+      "published": "2026-12-09",
       "categories": [
         "cs.CV",
         "cs.AI",
@@ -121,145 +95,193 @@
       ]
     },
     {
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "url": "http://arxiv.org/abs/2612.13675v1",
-      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the next textual observation, so their targets carry redundant feedback and cover only one transition of",
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "url": "http://arxiv.org/abs/2612.15486v1",
+      "summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight ad",
       "authors": [
-        "Yaoyin Zhang",
-        "Chongjun Tu",
-        "Zhibo Wang",
-        "Wei Cheng",
-        "Shuang Li",
-        "Difan Zou",
-        "Gang Yu"
+        "Jisang Han",
+        "Pedro Vélez",
+        "Mehdi S. M. Sajjadi",
+        "Seungryong Kim",
+        "Thiemo Alldieck"
       ],
-      "published": "2026-12-08",
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "url": "http://arxiv.org/abs/2612.15485v1",
+      "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors with",
+      "authors": [
+        "Yeji Choi",
+        "Paul Hyunbin Cho",
+        "Claire Kim",
+        "Jaewon Min",
+        "Jin Hyeon Kim",
+        "Jihye Park",
+        "Hyunhee Park",
+        "Park Min Kyu",
+        "Hyungju Chun",
+        "Jeany Son",
+        "Seungryong Kim"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+      "url": "http://arxiv.org/abs/2612.15482v1",
+      "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal per",
+      "authors": [
+        "Thao Nguyen",
+        "Viet Nguyen",
+        "Krishna Kumar Singh",
+        "Eli Shechtman",
+        "Alexei A. Efros",
+        "Yong Jae Lee",
+        "Yuheng Li"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "url": "http://arxiv.org/abs/2612.15475v1",
+      "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Te",
+      "authors": [
+        "Nidhal Jegham",
+        "Chan Young Koh",
+        "Boris Gamazaychikov",
+        "Sasha Luccioni"
+      ],
+      "published": "2026-12-09",
       "categories": [
         "cs.AI"
       ]
     },
     {
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "url": "http://arxiv.org/abs/2612.13673v1",
-      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the",
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "url": "http://arxiv.org/abs/2612.15470v1",
+      "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillati",
       "authors": [
-        "Laurentiu-Georgian Vasilescu",
-        "Ritvik Gupta",
-        "Pavlos Andreadis"
+        "Xvyuan Liu",
+        "Honglin Zhang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Zhuohang Li",
+        "Jingbo Xu",
+        "Yuwei Du",
+        "Jianjie Fang",
+        "Xin Zhang",
+        "Rongze Tang",
+        "Wentao Jiang",
+        "Zinuo Zhang",
+        "Changxi Wen",
+        "Xinchang Zhang",
+        "Zekai Chen",
+        "Lihong Wang",
+        "Liangwei Qin",
+        "Yiping Ma",
+        "Shuohang Zhang",
+        "Haisheng Su",
+        "Fengli Xu",
+        "Chen Gao",
+        "Wei Wu",
+        "Yong Li"
       ],
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-      "url": "http://arxiv.org/abs/2612.13667v1",
-      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model does not necessarily output. We test this gap on the Corr2Cause benchmark for two instruction-tuned models, by comparing what linear probes can recover from the hidden states against ",
-      "authors": [
-        "Mina Mikhael"
-      ],
-      "published": "2026-12-08",
-      "categories": [
-        "cs.LG",
-        "cs.CL"
-      ]
-    },
-    {
-      "title": "Why Does Deep Learning Generalize? Coherent Fitting",
-      "url": "http://arxiv.org/abs/2612.13660v1",
-      "summary": "Why do deep learning models memorize 100% random labels yet generalize on structured data? How do they avoid overfitting? We find a ratchet mechanism in which Cancellation Tension forces models to progress from simple, shared features to finer ones ahead of memorization--whereas random labels offer no shared features and jump straight to memorization. We call this process coherent fitting. To esta",
-      "authors": [
-        "Takuo Hamaguchi"
-      ],
-      "published": "2026-12-08",
-      "categories": [
+        "cs.RO",
         "cs.LG"
       ]
     },
     {
-      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "url": "http://arxiv.org/abs/2612.13658v1",
-      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder au",
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "url": "http://arxiv.org/abs/2612.15467v1",
+      "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range",
       "authors": [
-        "Stephen Kiilu",
-        "Kimberly L. Ray",
-        "Austin J. Leigh",
-        "Franco Pestilli"
+        "Yongjun He",
+        "Boran Han",
+        "Annan Yu",
+        "Yu Huang",
+        "Xiyuan Zhang",
+        "Bernie Wang",
+        "Shuai Zhang"
       ],
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "categories": [
-        "q-bio.NC",
-        "cs.CL",
-        "q-bio.QM"
+        "cs.LG",
+        "cs.DC"
       ]
     },
     {
-      "title": "Multitask, Every Region, All at Once: Region-Conditioned Simulation-Based Inference with Signal Detection and Region Evaluation at Colliders",
-      "url": "http://arxiv.org/abs/2612.13657v1",
-      "summary": "Collider simulations jointly encode whether an event is signal or background, the physics parameters governing signal events, and the kinematics used to define the signal regions. Standard pipelines with machine learning treat these as separate problems: training a classifier for signal detection, performing simulation-based inference for parameter estimation within a fixed region, and separately ",
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "url": "http://arxiv.org/abs/2612.15466v1",
+      "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the diffe",
       "authors": [
-        "Yong Sheng Koay",
-        "Thorsten Glüsenkamp",
-        "Stefano Moretti",
-        "Prashant Singh"
+        "Hongzhou Lin",
+        "Mikhail Belkin"
       ],
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "categories": [
-        "hep-ph",
+        "cs.AI",
         "cs.LG"
       ]
     },
     {
-      "title": "When Early Offline Evaluation Rejects Better Conversion Models",
-      "url": "http://arxiv.org/abs/2612.13650v1",
-      "summary": "Conversion-rate models are often compared offline on recent clicks whose conversions are still arriving. Such comparisons favor the model with lower average logits on the pending conversions. On Criteo data with 30-day labels, a network trained with a delayed-feedback loss had the lower mature log loss in all 8 development and holdout windows, yet a comparison one day after each window rejected it",
+      "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+      "url": "http://arxiv.org/abs/2612.15465v1",
+      "summary": "Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&E) images. However, these models, particularly their cell classification performance, often degrade under domain shift. While supervised fine-tuning can mitigate this issue, it requires costly pathologist annotations. To address this limitation, we propose a lightweight unsupervised domain adapta",
       "authors": [
-        "Zhe Dong"
+        "Haipeng Zhao",
+        "Shahira Abousamra",
+        "Meilong Xu",
+        "Aniruddha Ganguly",
+        "Michael L. Miller",
+        "Chao Chen"
       ],
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "categories": [
-        "cs.LG",
-        "cs.IR"
+        "cs.CV"
       ]
     },
     {
-      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-      "url": "http://arxiv.org/abs/2612.13645v1",
-      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE)",
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "url": "http://arxiv.org/abs/2612.15464v1",
+      "summary": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a metho",
       "authors": [
-        "Sweta Jena",
-        "Shruthi Muthukumar",
-        "Adithya Casichetty Addepalli",
-        "Likhit Bhogadi",
-        "Ronit Jalihal",
-        "Hemang Jain",
-        "Ponnurangam Kumaraguru"
+        "Luchao Qi",
+        "Ishan Rajendrakumar Dave",
+        "Jui-Hsien Wang",
+        "Jiaye Wu",
+        "Jun Myeong Choi",
+        "Rushikesh Zawar",
+        "Roni Sengupta",
+        "Xue Bai"
       ],
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "categories": [
-        "cs.AI",
-        "cs.LG",
-        "cs.RO"
+        "cs.CV"
       ]
     },
     {
-      "title": "The $G$--Equivariant Gromov--Wasserstein distance",
-      "url": "http://arxiv.org/abs/2612.13644v1",
-      "summary": "For $p\\in[1,\\infty]$, we introduce the $G$--Equivariant Gromov--Wasserstein distance on metric measure spaces with a continuous $G$--action of a fixed topological group $G$ and a $G$--invariant probability measure, by restricting the Gromov--Wasserstein problem to couplings invariant under the diagonal $G$--action. We establish attainment and metricity up to $G$--isomorphism, study its geometric a",
+      "title": "Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications",
+      "url": "http://arxiv.org/abs/2612.15460v1",
+      "summary": "Brain tumors cause many serious diseases nowadays. While implementation with convolutional neural networks and deep learning frameworks is a feasible approach for accurately managing the classification of brain tumors from magnetic resonance imaging, it requires careful preprocessing steps and specialized architectural designs. The proposed work is based on tumor classification using deep learning",
       "authors": [
-        "Facundo Mémoli",
-        "Tom Needham",
-        "Trung Nghia Nguyen"
+        "Anannya Paul",
+        "Hajera Begum",
+        "Shafkat Kibria"
       ],
-      "published": "2026-12-08",
+      "published": "2026-12-09",
       "categories": [
-        "math.MG",
-        "cs.CG",
-        "cs.LG",
-        "stat.ML"
+        "cs.CV"
       ]
     }
   ]

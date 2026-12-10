@@ -1,0 +1,288 @@
+{
+  "updated": "2026-12-10T15:05:15.158974+00:00",
+  "papers": [
+    {
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "url": "http://arxiv.org/abs/2612.15491v1",
+      "summary": "Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propo",
+      "authors": [
+        "Yunjae Won",
+        "Hyeonbin Hwang",
+        "Minjoon Seo",
+        "Seong Joon Oh"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "StreamJIT: Duplex inference for Timely Proactive Video Interaction",
+      "url": "http://arxiv.org/abs/2612.15490v1",
+      "summary": "Proactive streaming video interaction requires systems to continuously execute monitoring requests and respond promptly when target events occur. Existing methods leave answer generation on the post-trigger critical path, while event coverage alone does not establish whether notification timing and frequency satisfy the monitoring request. To address these limitations, we propose StreamJIT (Just-i",
+      "authors": [
+        "Xuyi Yang",
+        "Xiaohan Wang",
+        "Wenhao Zhang",
+        "Chenlong Wang",
+        "Ziyu Xu",
+        "Hohin Kwan",
+        "Zheng Ji",
+        "Songlin Yang",
+        "Anyi Rao"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Learning to Write Contextualized Visual Memories for Personal AI Agents",
+      "url": "http://arxiv.org/abs/2612.15489v1",
+      "summary": "Standard image captioning describes images in isolation, overlooking the personal context and connections across images that make them meaningful. We introduce pix2mem-agent, a memory-writing agent that learns to transform isolated image captions into contextualized visual memories. Our agent autonomously explores users' long-term photo histories, connects related observations across images and ti",
+      "authors": [
+        "Thao Nguyen",
+        "Viet Nguyen",
+        "Krishna Kumar Singh",
+        "Eli Shechtman",
+        "Alexei A. Efros",
+        "Yong Jae Lee",
+        "Yuheng Li"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "On the science of autonomous research and discovery I",
+      "url": "http://arxiv.org/abs/2612.15488v1",
+      "summary": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoreti",
+      "authors": [
+        "Tianze Jiang",
+        "Dayal Singh Kalra",
+        "Dhruva Karkada",
+        "Ethan Lake",
+        "Noam Levi",
+        "Boris Shigida",
+        "Sanae Lotfi",
+        "Andrey Gromov"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cond-mat.dis-nn",
+        "cs.LG",
+        "cs.MA"
+      ]
+    },
+    {
+      "title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "url": "http://arxiv.org/abs/2612.15487v1",
+      "summary": "Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In",
+      "authors": [
+        "Congrong Xu",
+        "Siyuan Bian",
+        "Jun Gao"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.GR"
+      ]
+    },
+    {
+      "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "url": "http://arxiv.org/abs/2612.15486v1",
+      "summary": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight ad",
+      "authors": [
+        "Jisang Han",
+        "Pedro Vélez",
+        "Mehdi S. M. Sajjadi",
+        "Seungryong Kim",
+        "Thiemo Alldieck"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "url": "http://arxiv.org/abs/2612.15485v1",
+      "summary": "Distractor-free 3D reconstruction aims to recover static scenes from casually captured images, where transient objects, or distractors, cause occlusions. Existing approaches filter out distractors, either as outliers during per-scene optimization, which requires dense captures, or as low-confidence regions in feed-forward 3D foundation models. Such filtering, however, only removes distractors with",
+      "authors": [
+        "Yeji Choi",
+        "Paul Hyunbin Cho",
+        "Claire Kim",
+        "Jaewon Min",
+        "Jin Hyeon Kim",
+        "Jihye Park",
+        "Hyunhee Park",
+        "Park Min Kyu",
+        "Hyungju Chun",
+        "Jeany Son",
+        "Seungryong Kim"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Learning to Reason over Long-Horizon Personal Visual Data",
+      "url": "http://arxiv.org/abs/2612.15482v1",
+      "summary": "Personal AI agents are gaining popularity, aiming to understand users' context and then act on their behalf, primarily through text-based interactions with users. Yet much of users' data and insights is multimodal, accumulated over years across their smart devices (e.g., photos, screenshots, videos, and slides). As a result, many user requests may involve reasoning over long-horizon multimodal per",
+      "authors": [
+        "Thao Nguyen",
+        "Viet Nguyen",
+        "Krishna Kumar Singh",
+        "Eli Shechtman",
+        "Alexei A. Efros",
+        "Yong Jae Lee",
+        "Yuheng Li"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "url": "http://arxiv.org/abs/2612.15475v1",
+      "summary": "As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Te",
+      "authors": [
+        "Nidhal Jegham",
+        "Chan Young Koh",
+        "Boris Gamazaychikov",
+        "Sasha Luccioni"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "url": "http://arxiv.org/abs/2612.15470v1",
+      "summary": "Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillati",
+      "authors": [
+        "Xvyuan Liu",
+        "Honglin Zhang",
+        "Zhiheng Zheng",
+        "Zhaolu Wang",
+        "Zhuohang Li",
+        "Jingbo Xu",
+        "Yuwei Du",
+        "Jianjie Fang",
+        "Xin Zhang",
+        "Rongze Tang",
+        "Wentao Jiang",
+        "Zinuo Zhang",
+        "Changxi Wen",
+        "Xinchang Zhang",
+        "Zekai Chen",
+        "Lihong Wang",
+        "Liangwei Qin",
+        "Yiping Ma",
+        "Shuohang Zhang",
+        "Haisheng Su",
+        "Fengli Xu",
+        "Chen Gao",
+        "Wei Wu",
+        "Yong Li"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "url": "http://arxiv.org/abs/2612.15467v1",
+      "summary": "Recurrent computation in latent space has emerged as an efficient and promising paradigm for solving complex and logic-intensive tasks. Recent looped architectures realize this paradigm by recurrently applying the same stack of Transformer layers before generating each token, decoupling the amount of computation from the number of parameters. We observe that varying recurrence depth offers a range",
+      "authors": [
+        "Yongjun He",
+        "Boran Han",
+        "Annan Yu",
+        "Yu Huang",
+        "Xiyuan Zhang",
+        "Bernie Wang",
+        "Shuai Zhang"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.LG",
+        "cs.DC"
+      ]
+    },
+    {
+      "title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "url": "http://arxiv.org/abs/2612.15466v1",
+      "summary": "AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the diffe",
+      "authors": [
+        "Hongzhou Lin",
+        "Mikhail Belkin"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "CellUDA: Unsupervised Domain Adaptation for Cell Classification in Histopathology",
+      "url": "http://arxiv.org/abs/2612.15465v1",
+      "summary": "Deep learning has enabled large-scale cell segmentation and classification in hematoxylin and eosin (H&E) images. However, these models, particularly their cell classification performance, often degrade under domain shift. While supervised fine-tuning can mitigate this issue, it requires costly pathologist annotations. To address this limitation, we propose a lightweight unsupervised domain adapta",
+      "authors": [
+        "Haipeng Zhao",
+        "Shahira Abousamra",
+        "Meilong Xu",
+        "Aniruddha Ganguly",
+        "Michael L. Miller",
+        "Chao Chen"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
+      "url": "http://arxiv.org/abs/2612.15464v1",
+      "summary": "Character image animation aims to animate a character in a still image using the motion from a reference video, and existing methods are designed to reproduce this motion faithfully. However, creators often need to modify specific motion attributes in real-world videos, such as the direction of movement or the pose of a limb, while preserving the rest of the motion. We present EditAnimate, a metho",
+      "authors": [
+        "Luchao Qi",
+        "Ishan Rajendrakumar Dave",
+        "Jui-Hsien Wang",
+        "Jiaye Wu",
+        "Jun Myeong Choi",
+        "Rushikesh Zawar",
+        "Roni Sengupta",
+        "Xue Bai"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Performance Analysis of Deep Transfer Learning Model in Brain Tumor Classifications",
+      "url": "http://arxiv.org/abs/2612.15460v1",
+      "summary": "Brain tumors cause many serious diseases nowadays. While implementation with convolutional neural networks and deep learning frameworks is a feasible approach for accurately managing the classification of brain tumors from magnetic resonance imaging, it requires careful preprocessing steps and specialized architectural designs. The proposed work is based on tumor classification using deep learning",
+      "authors": [
+        "Anannya Paul",
+        "Hajera Begum",
+        "Shafkat Kibria"
+      ],
+      "published": "2026-12-09",
+      "categories": [
+        "cs.CV"
+      ]
+    }
+  ]
+}
