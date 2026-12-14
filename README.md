@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-12 15:22 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-14 15:17 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search
+### 1. ArcheOne-3D: Grounding Any 3D Object in the Wild
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-11 · ✍️ Dingkang Liang, Sifan Tu, Yilin Zhao +5 more
+
+Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D....
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19038v1)
+
+---
+
+### 2. SCHetch: Benchmarking VLMs for Verifiable PCB Schematic Reconstruction from Images
 
 ![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-10 · ✍️ Kartik Narayan, Tian Cao, Zhen Yang +5 more
+📅 2026-12-11 · ✍️ Qinpei Luo, Ruichun Ma, Xinyu Zhang +1 more
 
-Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. Current benchmarks typically rely on a single image, after which retrieval and reasoning proceed largely in the textual domain. Likewise, most data generation pipelines remain text-...
+Vision-language models (VLMs) have made promising progress in visual understanding, but it remains under-explored how well they can understand complex visual artifacts and construct practical engineering designs. We introduce SCHetch, a benchmark for verifiable printed circuit board (PCB) schematic reconstruction from images, which comprises 2171 samples from real hardware designs. Reconstructing ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17347v1)
-
----
-
-### 2. Code as Pixels: Language Model Programs for Better Image Diffusion
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-10 · ✍️ Hongyang Du, Yunfei Xie, Cheng Wan +7 more
-
-Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity e...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17346v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19037v1)
 
 ---
 
-### 3. VITRO: Extracting Objects Sealed in Refractive Containers with Gaussian Ray Tracing
+### 3. PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
 
-![CV](https://img.shields.io/badge/cs.CV-blue)
+![AI](https://img.shields.io/badge/cs.AI-orange) ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-10 · ✍️ Li-Zhong Szu-Tu, Ting-Lin Wu, Chia-Jui Chang +4 more
+📅 2026-12-11 · ✍️ Sara Pieri, Paul Pacaud, Josef Sivic +2 more
 
-Museum specimens sealed in jars of preserving fluid or embedded in resin can only be photographed through their containers, where straight-ray methods bake the refraction into the object. Implicit methods trace refracted rays through a closed container but render at less than one frame per second, while fast Gaussian methods handle only one open water surface or thin glass that does not bend light...
+Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We i...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17345v1)
-
----
-
-### 4. SoPhy: Physically Plausible Video Generation via Self-Distillation
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-10 · ✍️ Md Haider Zama, David Romero, Salman Khan +2 more
-
-Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate whether useful physical guidance can instead be obtained from the generative model itself. Our approach builds on a simpl...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17344v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19034v1)
 
 ---
 
-### 5. MAGE: Metric Agentic Geometry Estimation using Accidental Rulers
+### 4. Beyond Compliance: Norm Internalisation in Multi-Agent Systems
 
-![CV](https://img.shields.io/badge/cs.CV-blue)
+![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-10 · ✍️ Guangzhao He, Linyi Jin, Pratul P. Srinivasan +8 more
+📅 2026-12-11 · ✍️ Yining Yuan, Weiru Liu, Nirav Ajmeri
 
-Modern geometry estimation models can reliably recover relative scene geometry from an image or video, but often struggle to accurately estimate its metric scale. Learning to estimate scale accurately requires large amounts of real-world data, which are difficult to collect outside of controlled indoor environments or driving vehicles. As a result, current metric depth estimators rely heavily on s...
+Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. However, compliance under enforcement does not imply internalisation. A norm is internalised when agents continue to follow it after enforcement stops. We ask whether, and under what sanctioning regimes, learning agents can internalise a norm. We compare centralised individual sanctions, ce...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17342v1)
-
----
-
-### 6. SoundingBoxes: What, When, and Where Sounds Occur in Videos
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-10 · ✍️ Mengyu Yang, Oriol Nieto, Johannes Imort +7 more
-
-Understanding the sounds in a video requires knowing what each sound is, when it occurs, and where it is coming from. Existing works address these questions through separate tasks, such as sound source localization, diarization, sound event detection, and captioning, leading to specialized models and disconnected outputs. We instead unify these into one task called dense audio-visual grounding and...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17343v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19031v1)
 
 ---
 
-### 7. Learning Electron Densities for Quantum-Informed Modeling of Biological Systems
+### 5. EigenMark : Robust and Undetectable Image Watermarking
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-11 · ✍️ Syamantak Kumar, Brian Jiang, Noah Golowich +1 more
+
+We study robust and computationally undetectable image watermarking for diffusion models. Edits such as crop-resize can preserve visible image content while substantially perturbing the recovered latent, making watermark detection difficult. We introduce EigenMark, a watermarking scheme that draws on cryptography, signal processing, diffusion theory, and high-dimensional statistics. Our main contr...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19030v1)
+
+---
+
+### 6. Paradifferential Neural Operators: Better Call Bony for Non-Linear PDEs
 
 ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-12-10 · ✍️ Alejandro J. Garza, Duccio Malinverni, Nidhin Thomas +10 more
+📅 2026-12-11 · ✍️ Daniel Sanchez, Tolga Birdal, Stefanos Zafeiriou +2 more
 
-All ground-state properties of a molecular system are encoded in its electron density. However, accurately predicting these properties requires computationally expensive ab initio methods to calculate the density, restricting simulations to small systems and short timescales. Machine learning offers a faster route to electron densities, but its ability to reproduce experimental observables and gen...
+Neural Operators have emerged as powerful architectures for learning mappings between infinite-dimensional function spaces. While predominantly deployed as PDE surrogates, their broader promise in data-driven AI for Science requires models capable of rigorously resolving complex non-linear interactions. To address this, we introduce ParaNO, a Fourier-based neural operator grounded in paradifferent...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17340v1)
-
----
-
-### 8. Agentic Video Motion Editing with Point Tracks
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-10 · ✍️ Cheng-De Fan, Mian-Heng Shan, Ming-Lun Lee +5 more
-
-Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing instruction-based editors and video generation models struggle with these tasks. We present an agentic framework for text-driven vi...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17336v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19029v1)
 
 ---
 
-### 9. Feed-Forward Long Sequence Streaming 3D Gaussian Splatting with Token Memory Retrieval
+### 7. True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models
+
+![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-11 · ✍️ Jenny Kunz
+
+Subword tokenizers often split closely related word forms into entirely different tokens. This has motivated the development of alternative input representations such as characters or visually rendered text. We study how the input representations affect the alignment of words with high surface similarity across languages, both within a script and across the Latin and Cyrillic scripts. To this end,...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19027v1)
+
+---
+
+### 8. A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies
+
+![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-11 · ✍️ Dheeraj Vattikonda, Michael Noukhovitch, Haolun Wu +7 more
+
+Agents will increasingly take on economically impactful, long-horizon tasks, but most current benchmarks evaluate them in isolated interactions with a single user. While such evaluations are useful for measuring whether agents can accurately accomplish tasks, they fail to capture the broader impact of deploying these agents in real-world marketplaces. In real markets, task completion alone is not ...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19026v1)
+
+---
+
+### 9. PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics
+
+![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-11 · ✍️ Guoyue Xu, Renzheng Zhang, Yuhan Liu +7 more
+
+Polymers are widely used in thermal applications, but most amorphous polymers have low thermal conductivities in the range of 0.1 to 0.5 W/(m K). The chemical space of candidate polymers is enormous, and physical simulation predictions, e.g., molecular dynamics (MD), cost significant time and computational resources. To choose where to sample, experts use their knowledge and intuition of structure...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19022v1)
+
+---
+
+### 10. HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-11 · ✍️ João Viterbo Vieira, José P. Carvalho, A. Pedro Aguiar
+
+Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit. The performance of LLM-based systems depends both on model weights and on their harness, the set of mechanisms that determines what information is s...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19018v1)
+
+---
+
+### 11. Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models
+
+![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-11 · ✍️ Sabrina Reguyal, Noah D. Goodman
+
+Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress---a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order to evaluate open-ended explora...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19017v1)
+
+---
+
+### 12. SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic Triggers in Backdoor Attacks
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-11 · ✍️ Jianyao Yin, Luca Arnaboldi, Pascal Berrang +1 more
+
+Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate, poisoning rate, and perturbation intensity, while largely overlooking the sample-specificity of triggers. Neglecting this factor can render comparisons between attacks incomplete and potentially misleading, since differences in input-dependent behavior which influence the learnability of bac...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19015v1)
+
+---
+
+### 13. FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-10 · ✍️ Honggyu An, Mungyeom Kim, Minkyeong Jeon +8 more
+📅 2026-12-11 · ✍️ Ünsal Öztürk, Hatef Otroshi Shahreza, Sébastien Marcel
 
-Streaming feed-forward 3D Gaussian Splatting (3DGS) processes a stream of input images, enabling scalable reconstruction of long sequences and scene updates as new observations arrive. However, existing methods predict pixel-aligned Gaussians and therefore generate redundant Gaussians in overlapping regions, which make the representation heavy and expensive, accumulate misalignment across chunks, ...
+Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for the people in the training data. Differential privacy (DP) limits how much any single entry of the training data can change the trained model, up to a privacy budget $(\varepsilon, δ)$. We propose FaceDiP, which pretrains an FR backbone on synthetic identities and then fine-tunes this backbone...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17335v1)
-
----
-
-### 10. Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-10 · ✍️ Jiacheng Zhu, Yuxiang Wei, Fred Zhang +22 more
-
-AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited settings with a focus on small models and limited GPU access. We introduce Mini-Frontier-Lab (MFL), a benchmark that emulates the development loop of frontier models. Our benchmark ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17333v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19012v1)
 
 ---
 
-### 11. Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-10 · ✍️ Nataliya Kosmyna, Eugene Hauptmann, Diane Balallo +1 more
-
-Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively, there is a tax on all information we input, output, process, keep, remember, and even when we forget. We built tools to help ourselves with all types of cognitive tasks, from stud...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17326v1)
-
----
-
-### 12. PhysHow: Grounding Procedural Knowledge into Physical Experience
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-10 · ✍️ Jieneng Chen, Ruihong Shen, Chengxin Qian +7 more
-
-Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to "rinse the test tube," but not that water enters only beneath the running spout or that a filled tube spills when tilted, details a robot can learn only by trying. We present PhysHow, which grounds written proce...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17324v1)
-
----
-
-### 13. Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding
+### 14. Monocular-Inertial Multi-Gate State Estimation for Real-Time Autonomous Drone Racing
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-10 · ✍️ Deheng Zhang, Letian Shi, Sayan Deb Sarkar +7 more
+📅 2026-12-11 · ✍️ Rodrigo Da-Silva-Gomez, Javier Melero-Deza, Rafael Perez-Segui +3 more
 
-Video spatial reasoning requires models to integrate visual information across frames to understand spatial relationships. Models trained with final-answer-only supervision can exploit biases in the training distribution without learning to identify the visual evidence that supports their predictions. This motivates explicit supervision of both what spatial evidence a model should extract and how ...
+Autonomous drone racing requires traversing a known sequence of gates at high speed while localizing onboard without GPS, where small errors rapidly lead to failure. Visual-inertial odometry (VIO), the standard solution, accumulates drift and degrades under motion blur in aggressive flight. Gates at known positions can remove this drift, as each detection provides an absolute, drift-free geometric...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17323v1)
-
----
-
-### 14. Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-10 · ✍️ Yulun Zhang, Ren-jian Wang, Zixiang Jiang +3 more
-
-We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempted to optimize the system throughput of warehouses by optimizing their layout (e.g., the physical locations of the storage shelves) while assuming a fixed storage capacity (i.e., th...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17322v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.19001v1)
 
 ---
 
-### 15. A reliable AI-powered Kaplan-Meier estimator
+### 15. L2Ofor2SP: Learning-to-Optimize for Two-stage Stochastic Programs with Continuous Recourse
 
 ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-12-10 · ✍️ Rebecca Farina, Allen Goodman, Nikita Makarov +1 more
+📅 2026-12-11 · ✍️ Lidiia Shchichko, Satyaveer S. Chauhan, Erick Delage +1 more
 
-A major failure mode for clinical trials is enrolling too few patients to draw meaningful conclusions, particularly when the outcome of interest is an event time---the duration of time until some adverse event, such as a cardiac event or cancer progression---which we may not observe for every patient. Suppose one also has access to the covariates of many more individuals from the same population, ...
+We propose a learning framework for families of two-stage stochastic programs (2SP) with binary first-stage decisions and continuous recourse. Rather than fitting the recourse value at sampled decisions, a graph neural network predicts either a score for each first-stage variable or a (possibly infeasible) solution. The framework then obtains a decision by optimizing a surrogate objective with the...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.17321v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.18998v1)
 
 ---
 
