@@ -1,0 +1,271 @@
+{
+  "updated": "2026-12-15T20:01:21.713384+00:00",
+  "papers": [
+    {
+      "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2612.22962v1",
+      "summary": "General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained ",
+      "authors": [
+        "Sangli Teng",
+        "Huixuan Cheng",
+        "Andy Yat Ho Liu",
+        "Qiayuan Liao",
+        "Koushil Sreenath"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.RO",
+        "cs.LG",
+        "eess.SY"
+      ]
+    },
+    {
+      "title": "Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis",
+      "url": "http://arxiv.org/abs/2612.22960v1",
+      "summary": "Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input es",
+      "authors": [
+        "Ibrahim Engin Taze",
+        "Martin Masanes Didyk",
+        "Yashar Eftekhar Azam"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "eess.SY",
+        "math.OC"
+      ]
+    },
+    {
+      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+      "url": "http://arxiv.org/abs/2612.22959v1",
+      "summary": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow",
+      "authors": [
+        "Wenrui Bao",
+        "Anh Dao",
+        "Chetan Choudhary",
+        "Huanrui Yang",
+        "Di Wu",
+        "Yuzhang Shang"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
+      "url": "http://arxiv.org/abs/2612.22953v1",
+      "summary": "World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model ",
+      "authors": [
+        "Bihe Zhao",
+        "Xun Wang",
+        "Franziska Boenisch",
+        "Adam Dziedzic"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
+      "url": "http://arxiv.org/abs/2612.22952v1",
+      "summary": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical pre",
+      "authors": [
+        "Arkan Kautsar",
+        "Shibo Jin"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "url": "http://arxiv.org/abs/2612.22951v1",
+      "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot pra",
+      "authors": [
+        "Canyu Zhao",
+        "Xunzhi Xiang",
+        "Zhu Yu",
+        "Wenbo Hu",
+        "Kunhao Liu",
+        "Hao Chen",
+        "Mingyu Liu",
+        "Weijie Wang",
+        "Hua Geng",
+        "Duochao Shi",
+        "Liyang Li",
+        "Ying Shan",
+        "Chunhua Shen"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+      "url": "http://arxiv.org/abs/2612.22942v1",
+      "summary": "We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only o",
+      "authors": [
+        "Jini Yang",
+        "Chenglin Cui",
+        "Seungryong Kim",
+        "Changjae Oh"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
+      "url": "http://arxiv.org/abs/2612.22939v1",
+      "summary": "Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and",
+      "authors": [
+        "Gabrielle Kaili-May Liu",
+        "Ben Bogin",
+        "Shawn Xu",
+        "Dror Marcus",
+        "Shruthi Prabhakara",
+        "Avinatan Hassidim",
+        "Yossi Matias",
+        "Arman Cohan",
+        "Alon Jacovi",
+        "Mohit Agarwal"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching",
+      "url": "http://arxiv.org/abs/2612.22935v1",
+      "summary": "Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution fo",
+      "authors": [
+        "Nengneng Yu",
+        "Peiqing Chen",
+        "Yuchen You",
+        "Sixian Xiong",
+        "Yibo Zhao",
+        "Lin Yang",
+        "Zaoxing Liu"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "cs.OS",
+        "cs.PF",
+        "cs.SE"
+      ]
+    },
+    {
+      "title": "From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo",
+      "url": "http://arxiv.org/abs/2612.22933v1",
+      "summary": "Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improve",
+      "authors": [
+        "Haoyan Yang",
+        "Sai Akhil Kogilathota",
+        "Xiang Li",
+        "Solha Park",
+        "Tianming Sha",
+        "Jiawei Zhou"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "The minimax regret of convex bandits on an interval",
+      "url": "http://arxiv.org/abs/2612.22929v1",
+      "summary": "We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\\sqrt{T\\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses",
+      "authors": [
+        "Andrew Gao",
+        "William Gao"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+      "url": "http://arxiv.org/abs/2612.22925v1",
+      "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across obs",
+      "authors": [
+        "Qi Wu",
+        "Tarasha Khurana",
+        "Deva Ramanan",
+        "Khiem Vuong"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+      "url": "http://arxiv.org/abs/2612.22924v1",
+      "summary": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so th",
+      "authors": [
+        "Khiem Vuong",
+        "Nikhil Keetha",
+        "Johannes Schönberger",
+        "Lorenzo Bertoni",
+        "Christian Richardt",
+        "Samuel Rota Bulò",
+        "Deva Ramanan",
+        "Srinivasa Narasimhan",
+        "Peter Kontschieder",
+        "Peter Hedman"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning",
+      "url": "http://arxiv.org/abs/2612.22921v1",
+      "summary": "Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually forgetting has rarely been examined. To examine this, we probe the actor, the critic, and the shared en",
+      "authors": [
+        "Kisung Shin",
+        "Chang-Hoon Jeong",
+        "Hanwool Sul",
+        "Byoung-Tak Zhang"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT",
+      "url": "http://arxiv.org/abs/2612.22920v1",
+      "summary": "Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA parameters and thereby alter an earlier task's predictive distribution. We call this change shared drift. We study maintenance in systems where all tasks continue to use the same updated shared state",
+      "authors": [
+        "Wanying Dou",
+        "Linkai Peng",
+        "Zhixiang Wang",
+        "Ziliang Hong",
+        "Alexander Misharin",
+        "Ulas Bagci"
+      ],
+      "published": "2026-12-14",
+      "categories": [
+        "cs.LG"
+      ]
+    }
+  ]
+}
