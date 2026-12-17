@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-15 20:01 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-17 06:53 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-14 · ✍️ Sangli Teng, Huixuan Cheng, Andy Yat Ho Liu +2 more
-
-General and expressive humanoid whole-body control requires tracking diverse human motions while maintaining safety in the physical world. In this work, we present SuperSafe, a whole-body humanoid control framework that jointly synthesizes a safe tracking policy and its candidate forward invariant set as the safety certificate. SuperSafe formulates humanoid motion tracking as a safety-constrained ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22962v1)
-
----
-
-### 2. Jacobian-Based versus Unscented Nonlinear Recursive Input-Rejection Estimation: Joint Identification of Stiffness, Damping, and Bouc-Wen Hysteresis
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-14 · ✍️ Ibrahim Engin Taze, Martin Masanes Didyk, Yashar Eftekhar Azam
-
-Output-only structural state-parameter identification is complicated by unknown excitation. This study develops an unscented realization of the nonlinear recursive input-rejection estimator (NRIRE), replacing first-order Jacobian moment propagation with two unscented transformations while preserving algebraic input rejection. Neither method requires an input evolution model or an explicit input es...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22960v1)
-
----
-
-### 3. AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots
-
-![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-14 · ✍️ Wenrui Bao, Anh Dao, Chetan Choudhary +3 more
-
-Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. However, this robustness comes from calling the LLM at every step, which makes them expensive and slow...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22959v1)
-
----
-
-### 4. Provenance Tracing for World Models: Was This Agent Trained in My World Model?
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-14 · ✍️ Bihe Zhao, Xun Wang, Franziska Boenisch +1 more
-
-World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22953v1)
-
----
-
-### 5. Silent Completion: What Language Models Do with Unstated Physical Premises
-
-![CL](https://img.shields.io/badge/cs.CL-green) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-14 · ✍️ Arkan Kautsar, Shibo Jin
-
-Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language models by pairing each physics problem with two single-edit versions: one that deletes a physical pre...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22952v1)
-
----
-
-### 6. Just-in-Time Worlds: An Agentic World Model That Grows Where You Go
+### 1. Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis
 
 ![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-14 · ✍️ Canyu Zhao, Xunzhi Xiang, Zhu Yu +10 more
+📅 2026-12-16 · ✍️ Shilong Zhang, Shoufa Chen, Yatai Ji +7 more
 
-We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot pra...
+The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Gu...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22951v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27231v1)
 
 ---
 
-### 7. Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy
+### 2. Cardea: Learning How Much Robot Policies Should Rely on Imagination
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-14 · ✍️ Jini Yang, Chenglin Cui, Seungryong Kim +1 more
+📅 2026-12-16 · ✍️ Xiuyu Yang, Haoyu Zhen, Yuncong Yang +3 more
 
-We present Track Action Model (TAM), which repurposes a pretrained video-diffusion 3D point tracker into a manipulation policy. From a single RGB-D observation and an instruction, TAM forecasts dense 3D scene motion anchored to the initial scene, and its action head reads these motion latents at task-relevant points to predict a complete sequence of robot poses and gripper commands. Trained only o...
+Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action t...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22942v1)
-
----
-
-### 8. The Metacognitive Anatomy of Multi-Turn Failures in LLMs
-
-![CL](https://img.shields.io/badge/cs.CL-green) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-14 · ✍️ Gabrielle Kaili-May Liu, Ben Bogin, Shawn Xu +7 more
-
-Multi-turn (MT) interactions are central to real-world LLM deployment, yet leading models continue to exhibit MT failures such as loss of context, self-contradiction, and failure to adapt. Such failures are increasingly linked to _metacognitive_ deficiencies such as poor calibration or faulty self-assessment of reasoning efficacy. However, how well LLMs monitor their own behavior across turns, and...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22939v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27229v1)
 
 ---
 
-### 9. BigRabbit: Concurrent Local MoE Serving with Dynamic Right-Sized Batching
+### 3. OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning
 
-![AI](https://img.shields.io/badge/cs.AI-orange)
+![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-14 · ✍️ Nengneng Yu, Peiqing Chen, Yuchen You +4 more
+📅 2026-12-16 · ✍️ Zhongxiao Cong, Alan Z. Song, Andrew Owens +1 more
 
-Self-hosted mixture-of-experts (MoE) models on consumer GPUs increasingly serve concurrent users and parallel agents. Because their weights exceed GPU memory, local engines keep only an expert cache on the GPU, where it competes with request state for memory. Decode throughput therefore peaks at an interior batch size that shrinks as contexts grow, and existing engines miss it: serial execution fo...
+Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., mult...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22935v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27228v1)
 
 ---
 
-### 10. From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo
+### 4. Sampling a Language Model by Perturbing Its Weights
 
 ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
 
-📅 2026-12-14 · ✍️ Haoyan Yang, Sai Akhil Kogilathota, Xiang Li +3 more
+📅 2026-12-16 · ✍️ Akshat Gupta, Alexander Lu, Janice May Lin +4 more
 
-Despite growing progress in automating different aspects of language model development, the broader process of model improvement remains largely driven by human researchers. We introduce Zevo, a self-improving multi-agent system that transforms language model development into a continuous, feedback-driven process. Given a user-defined objective, Zevo coordinates the full lifecycle of model improve...
+Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22933v1)
-
----
-
-### 11. The minimax regret of convex bandits on an interval
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-14 · ✍️ Andrew Gao, William Gao
-
-We determine the cost of allowing a convex loss to change between rounds of a one-dimensional bandit problem. With $T$ rounds and convex losses from $[0,1]$ to $[0,1]$, the minimax expected regret against the best fixed point in hindsight is of order $\sqrt{T\log(2T)}$. Even a deterministic sequence of quadratics fixed before play forces this rate with exact feedback. The upper bound allows losses...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22929v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27227v1)
 
 ---
 
-### 12. GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors
+### 5. MOSAIC: Benchmarking Late-Bound Robotic Manipulation
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-16 · ✍️ Tingyi Yang, Yinghua Zhou, Hao Gu +9 more
+
+Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27226v1)
+
+---
+
+### 6. NanoRelive: Interactive Video Replay in Real Time
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-14 · ✍️ Qi Wu, Tarasha Khurana, Deva Ramanan +1 more
+📅 2026-12-16 · ✍️ Yue Chen, Xingyu Chen, Kaicheng Yu +2 more
 
-Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across obs...
+Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22925v1)
-
----
-
-### 13. Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-14 · ✍️ Khiem Vuong, Nikhil Keetha, Johannes Schönberger +7 more
-
-Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so th...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22924v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27224v1)
 
 ---
 
-### 14. Where Does Forgetting Live in Actor-Critic? Component-Wise Diagnosis and Targeted Protection in Continual Reinforcement Learning
-
-![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-14 · ✍️ Kisung Shin, Chang-Hoon Jeong, Hanwool Sul +1 more
-
-Reinforcement learning agents that learn tasks in sequence tend to overwrite what they learned before. Most existing methods prevent this by deciding in advance what to protect, such as every weight equally or only the actor. However, whether such a fixed choice matches how the agent is actually forgetting has rarely been examined. To examine this, we probe the actor, the critic, and the shared en...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22921v1)
-
----
-
-### 15. Private Adapters Can Forget Without Changing: Shared Drift and Private Repair in Multi-Task PEFT
+### 7. DeFormer: Latent-Based Music Source Separation Beyond Four Stems
 
 ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-12-14 · ✍️ Wanying Dou, Linkai Peng, Zhixiang Wang +3 more
+📅 2026-12-16 · ✍️ Or Tal, Yossi Adi
 
-Freezing a task-specific adapter does not guarantee unchanged predictions when shared parameters remain trainable. In shared-private parameter-efficient fine-tuning, later tasks can change shared LoRA parameters and thereby alter an earlier task's predictive distribution. We call this change shared drift. We study maintenance in systems where all tasks continue to use the same updated shared state...
+In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.22920v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27220v1)
+
+---
+
+### 8. Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-16 · ✍️ Chao Liu, Ying Shen, Shaowei Liu +9 more
+
+Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27215v1)
+
+---
+
+### 9. Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-16 · ✍️ Mantas Mazeika, Addison J. Wu, Richard Ren +6 more
+
+Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks t...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27214v1)
+
+---
+
+### 10. Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design
+
+![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-16 · ✍️ Ruirong Huang, Zhe Ou, Jienan Chen +2 more
+
+AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in dat...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27211v1)
+
+---
+
+### 11. Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-16 · ✍️ Jiacheng Cui, Xinyue Bi, Jiacheng Liu +2 more
+
+Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by generating again. We explore an alternative paradigm: code as an executable visual representation (CEVR) implemented through an Image-to-Code-to-Image framework, i...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27210v1)
+
+---
+
+### 12. LidarCity: LiDAR Simulation in a Procedurally Generated World
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-16 · ✍️ Anastasiia Lelekova, Alexandra Ovsyannikova, Anastasiia Leskova +4 more
+
+We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then cre...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27206v1)
+
+---
+
+### 13. Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-16 · ✍️ Tom Hickling, Justin Sirignano, Jonathan MacArt
+
+This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \emph{ad hoc} clipping or averaging. We propose online Germano l...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27198v1)
+
+---
+
+### 14. Perceptually Uniform Sliders for 3D Editing
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-16 · ✍️ David Serrano-Lozano, Duygu Ceylan, Yannick Hold-Geoffroy +3 more
+
+Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and a text instruction into a continuous sequence of assets, where equal slider steps produce equal perceptual change. Our m...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27192v1)
+
+---
+
+### 15. Conformal Prediction Under Calibration Data Leakage in Language Models
+
+![CL](https://img.shields.io/badge/cs.CL-green) ![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-16 · ✍️ Renjitha Kulavil, Hari Prasad
+
+Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spa...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.27189v1)
 
 ---
 
