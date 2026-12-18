@@ -1,281 +1,266 @@
 {
-  "updated": "2026-12-17T06:53:51.140984+00:00",
+  "updated": "2026-12-18T06:16:51.447192+00:00",
   "papers": [
     {
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "url": "http://arxiv.org/abs/2612.27231v1",
-      "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Gu",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "url": "http://arxiv.org/abs/2612.29450v1",
+      "summary": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding bac",
       "authors": [
-        "Shilong Zhang",
-        "Shoufa Chen",
-        "Yatai Ji",
-        "Hui Ding",
-        "Wei Peng",
-        "Fanny Yang",
-        "Lu Guo",
-        "Mindi Yuan",
-        "Wei Liu",
-        "Ping Luo"
+        "Konstantinos Kalyfommatos",
+        "Andrianos Michail",
+        "Marius Huber",
+        "Bill Psomas",
+        "Simon Clematide",
+        "Juri Opitz"
       ],
-      "published": "2026-12-16",
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ]
+    },
+    {
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "url": "http://arxiv.org/abs/2612.29449v1",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed fram",
+      "authors": [
+        "Xiaoqian Liang",
+        "Hongyuan Chen",
+        "Yongshan Zhu",
+        "Binbin Huang",
+        "Anpei Chen"
+      ],
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+      "url": "http://arxiv.org/abs/2612.29448v1",
+      "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient fram",
+      "authors": [
+        "Connor Dunlop",
+        "Pinar Yanardag"
+      ],
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "url": "http://arxiv.org/abs/2612.29447v1",
+      "summary": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We theref",
+      "authors": [
+        "Shravan Venkatraman",
+        "Abdelrahman Shaker",
+        "Rao Muhammad Anwer",
+        "Salman Khan",
+        "Fahad Khan"
+      ],
+      "published": "2026-12-17",
       "categories": [
         "cs.CV",
-        "cs.AI",
-        "cs.MM"
+        "cs.LG"
       ]
     },
     {
-      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
-      "url": "http://arxiv.org/abs/2612.27229v1",
-      "summary": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action t",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "url": "http://arxiv.org/abs/2612.29444v1",
+      "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor fo",
       "authors": [
-        "Xiuyu Yang",
-        "Haoyu Zhen",
-        "Yuncong Yang",
-        "Junyi Cao",
-        "Xueyang Yu",
-        "Chuang Gan"
+        "Umair Nawaz",
+        "Ufaq Khan",
+        "Abdelrahman M. Shaker",
+        "Muhammad Haris Khan",
+        "Salman Khan",
+        "Fahad Shahbaz Khan"
       ],
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "categories": [
-        "cs.RO",
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+      "url": "http://arxiv.org/abs/2612.29445v1",
+      "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting \"smoke rising from an incense stic",
+      "authors": [
+        "Tahira Kazimi",
+        "Connor Dunlop",
+        "Shubhankar Borse",
+        "Munawar Hayat",
+        "Fatih Porikli",
+        "Pinar Yanardag"
+      ],
+      "published": "2026-12-17",
+      "categories": [
         "cs.CV"
       ]
     },
     {
-      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
-      "url": "http://arxiv.org/abs/2612.27228v1",
-      "summary": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., mult",
+      "title": "What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models",
+      "url": "http://arxiv.org/abs/2612.29446v1",
+      "summary": "In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined \"golden label\". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding s",
       "authors": [
-        "Zhongxiao Cong",
-        "Alan Z. Song",
-        "Andrew Owens",
-        "Shubham Tulsiani"
+        "Ritesh Thawkar",
+        "Sara Ghaboura",
+        "Omkar Thawakar",
+        "Salman Khan",
+        "Fahad Shahbaz Khan",
+        "Jorma Laaksonen",
+        "Rao Muhammad Anwer"
       ],
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "categories": [
         "cs.CV"
       ]
     },
     {
-      "title": "Sampling a Language Model by Perturbing Its Weights",
-      "url": "http://arxiv.org/abs/2612.27227v1",
-      "summary": "Language models do not have to be sampled in token space alone. They can also be sampled in weight space. Sampling from a language model usually means drawing tokens from its output distribution while the weights stay fixed. We instead do the reverse: we perturb the weights of a model, in effect drawing an entire model from a distribution of models centered around the original, and always pick its",
+      "title": "Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images",
+      "url": "http://arxiv.org/abs/2612.29443v1",
+      "summary": "Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from inte",
       "authors": [
-        "Akshat Gupta",
-        "Alexander Lu",
-        "Janice May Lin",
-        "Marquita Ellis",
-        "Leshem Choshen",
-        "Gopala Anumanchipalli",
-        "Chun-Liang Li"
+        "Jameel Hassan",
+        "Vishal M. Patel"
       ],
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+      "url": "http://arxiv.org/abs/2612.29442v1",
+      "summary": "Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camera view. We therefore introduce DriveMirro",
+      "authors": [
+        "Xin Zhou",
+        "Zongchuang Zhao",
+        "Zhibo Yang",
+        "Zhaohai Li",
+        "Dingkang Liang",
+        "Xiang Bai"
+      ],
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+      "url": "http://arxiv.org/abs/2612.29441v1",
+      "summary": "Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost",
+      "authors": [
+        "Yiwei Lyu",
+        "Stefano Ambrogio",
+        "Ziyun Li",
+        "Anxhelo Diko",
+        "Honglak Lee",
+        "Todd C. Hollon",
+        "Chiao Liu",
+        "Barbara De Salvo",
+        "Jieyu Lin"
+      ],
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "url": "http://arxiv.org/abs/2612.29437v1",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model",
+      "authors": [
+        "Andreas Bjerregaard",
+        "Ole Winther"
+      ],
+      "published": "2026-12-17",
+      "categories": [
+        "cs.LG",
         "cs.AI",
         "cs.CL"
       ]
     },
     {
-      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-      "url": "http://arxiv.org/abs/2612.27226v1",
-      "summary": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history",
+      "title": "Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes",
+      "url": "http://arxiv.org/abs/2612.29435v1",
+      "summary": "Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four chan",
       "authors": [
-        "Tingyi Yang",
-        "Yinghua Zhou",
-        "Hao Gu",
-        "Hao Dong",
-        "Maulik Bhatt",
-        "Thang Vu",
-        "Charles Ochoa",
-        "Rowan McAllister",
-        "Igor Vasiljevic",
-        "Vitor Guizilini",
-        "Junjie Ye",
-        "Yue Wang"
+        "Zehao Chen",
+        "Guojun Liu"
       ],
-      "published": "2026-12-16",
-      "categories": [
-        "cs.RO",
-        "cs.AI",
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "NanoRelive: Interactive Video Replay in Real Time",
-      "url": "http://arxiv.org/abs/2612.27224v1",
-      "summary": "Interacting with a captured video requires faithful visual feedback as users change the camera, revisit moments, and edit objects. We present NanoRelive, a framework for real-time video replay across diverse real-world scenes. Our key insight is to store the world in an editable scene proxy and compact scene tokens, making high-fidelity replay a lightweight refinement task after each interaction. ",
-      "authors": [
-        "Yue Chen",
-        "Xingyu Chen",
-        "Kaicheng Yu",
-        "Gerard Pons-Moll",
-        "Yuliang Xiu"
-      ],
-      "published": "2026-12-16",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-      "url": "http://arxiv.org/abs/2612.27220v1",
-      "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation ",
-      "authors": [
-        "Or Tal",
-        "Yossi Adi"
-      ],
-      "published": "2026-12-16",
-      "categories": [
-        "cs.SD",
-        "cs.LG"
-      ]
-    },
-    {
-      "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-      "url": "http://arxiv.org/abs/2612.27215v1",
-      "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher",
-      "authors": [
-        "Chao Liu",
-        "Ying Shen",
-        "Shaowei Liu",
-        "Julius Berner",
-        "Amirmojtaba Sabour",
-        "Liyuan Zhu",
-        "Alex Trevithick",
-        "Rafał Karp",
-        "Enting Liu",
-        "Shalini De Mello",
-        "Ismini Lourentzou",
-        "Arash Vahdat"
-      ],
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "categories": [
         "cs.CV",
         "cs.LG"
       ]
     },
     {
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "url": "http://arxiv.org/abs/2612.27214v1",
-      "summary": "Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could rapidly slip out of control, with catastrophic consequences. As AIs take on more research and development, consequential choices inside AI companies shift from human researchers to these agents, yet little is known about what risks t",
+      "title": "Hybrid Analytic Differentiability for Physics Simulation",
+      "url": "http://arxiv.org/abs/2612.29429v1",
+      "summary": "GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constrai",
       "authors": [
-        "Mantas Mazeika",
-        "Addison J. Wu",
-        "Richard Ren",
-        "Matei Anghel",
-        "Zhengyang Shan",
-        "Kaijian Zou",
-        "Jaehyuk J. Lim",
-        "Long Phan",
-        "Dan Hendrycks"
+        "Eliot Xing",
+        "Eric Heiden",
+        "Miles Macklin"
       ],
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL",
-        "cs.CY"
-      ]
-    },
-    {
-      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
-      "url": "http://arxiv.org/abs/2612.27211v1",
-      "summary": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUnit, a harness that gives circuit boards unit tests. Our key observation is that the test oracle is already written in dat",
-      "authors": [
-        "Ruirong Huang",
-        "Zhe Ou",
-        "Jienan Chen",
-        "Zihan Wang",
-        "Renjie Zhao"
-      ],
-      "published": "2026-12-16",
-      "categories": [
-        "cs.AI",
-        "cs.AR",
-        "cs.SE"
-      ]
-    },
-    {
-      "title": "Image to Code to Image: Bridging the Photorealism Gap with Coding Agent Harness",
-      "url": "http://arxiv.org/abs/2612.27210v1",
-      "summary": "Modern image generation relies on implicit visual representations by GANs, diffusion or autoregressive models, which synthesize pixels without explicit objects, lights or camera, so their output cannot be verified or corrected except by generating again. We explore an alternative paradigm: code as an executable visual representation (CEVR) implemented through an Image-to-Code-to-Image framework, i",
-      "authors": [
-        "Jiacheng Cui",
-        "Xinyue Bi",
-        "Jiacheng Liu",
-        "Xiaohan Zhao",
-        "Zhiqiang Shen"
-      ],
-      "published": "2026-12-16",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "LidarCity: LiDAR Simulation in a Procedurally Generated World",
-      "url": "http://arxiv.org/abs/2612.27206v1",
-      "summary": "We present LidarCity, a novel approach for LiDAR generation that harnesses frontier LLMs to automatically construct procedural simulators. Existing approaches to LiDAR generation typically rely on end-to-end generative models, which require large training budgets, extensive tuning, and have unclear failure modes. In contrast, LidarCity uses LLM agents to tune a procedural generator, which then cre",
-      "authors": [
-        "Anastasiia Lelekova",
-        "Alexandra Ovsyannikova",
-        "Anastasiia Leskova",
-        "Daniil Baryshev",
-        "Maksim Petukhov",
-        "Boris Kovalenko",
-        "Vlas Zyrianov"
-      ],
-      "published": "2026-12-16",
-      "categories": [
-        "cs.CV"
-      ]
-    },
-    {
-      "title": "Data-Free Training of Neural Network Subgrid-Scale Models via Online Optimization of the Germano Identity",
-      "url": "http://arxiv.org/abs/2612.27198v1",
-      "summary": "This paper works towards addressing two challenges in large-eddy simulation (LES) subgrid-scale (SGS) modeling: (i) how to scale machine learning (ML) SGS models to high Reynolds numbers when generating direct numerical simulation (DNS) training data is computationally intractable, and (ii) how to stabilize dynamic SGS models without \\emph{ad hoc} clipping or averaging. We propose online Germano l",
-      "authors": [
-        "Tom Hickling",
-        "Justin Sirignano",
-        "Jonathan MacArt"
-      ],
-      "published": "2026-12-16",
-      "categories": [
-        "physics.flu-dyn",
+        "cs.RO",
         "cs.LG"
       ]
     },
     {
-      "title": "Perceptually Uniform Sliders for 3D Editing",
-      "url": "http://arxiv.org/abs/2612.27192v1",
-      "summary": "Instruction-based methods let users edit 3D assets from a text prompt but return a single edited asset, leaving users no control over how strongly the instruction is applied. We present perceptually uniform sliders for 3D editing, a training-free method that turns a 3D asset and a text instruction into a continuous sequence of assets, where equal slider steps produce equal perceptual change. Our m",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "http://arxiv.org/abs/2612.29424v1",
+      "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday p",
       "authors": [
-        "David Serrano-Lozano",
-        "Duygu Ceylan",
-        "Yannick Hold-Geoffroy",
-        "Iliyan Georgiev",
-        "Javier Vazquez-Corral",
-        "Anna Frühstück"
+        "Qingle Liu",
+        "Chunyu Liu",
+        "Wenyi Li",
+        "Deyao Hong",
+        "Yong Yan",
+        "Kaicheng Yang",
+        "Kaituo Feng",
+        "Mingju Gao",
+        "Zheng Jiang",
+        "Yizhe Chi",
+        "Youjie Zheng",
+        "Zhikai Wang",
+        "Jinxi Li",
+        "Cheng Qian",
+        "Shulin Tian",
+        "Bingxiang He",
+        "Xiangyang Wang",
+        "Lang Feng",
+        "Siqi Zhong",
+        "Qiran Liu",
+        "Calvin Xiao",
+        "Kaisen Yang",
+        "Huan-ang Gao"
       ],
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "categories": [
-        "cs.GR",
-        "cs.CV"
+        "cs.AI"
       ]
     },
     {
-      "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-      "url": "http://arxiv.org/abs/2612.27189v1",
-      "summary": "Conformal prediction is increasingly used to quantify uncertainty in language models. Its reliability, however, can be compromised when examples used for calibration have already been encountered during fine-tuning. The extent to which such exposure affects prediction coverage remains poorly understood. We investigate this problem through controlled experiments across 48 fine-tuned checkpoints spa",
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "url": "http://arxiv.org/abs/2612.29421v1",
+      "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencod",
       "authors": [
-        "Renjitha Kulavil",
-        "Hari Prasad"
+        "Tommaso Galliena",
+        "Austin T. Wang",
+        "Angel X. Chang"
       ],
-      "published": "2026-12-16",
+      "published": "2026-12-17",
       "categories": [
-        "cs.CL",
+        "cs.CV",
         "cs.AI",
-        "cs.LG"
+        "cs.CL"
       ]
     }
   ]
