@@ -1,24 +1,12 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-18 06:16 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-19 05:56 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. On Post-Hoc Dimensionality Reduction of Text Embeddings
-
-![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-17 · ✍️ Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber +3 more
-
-Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding bac...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29450v1)
-
----
-
-### 2. AMoMo: The Future as a Query for World Motion Models
+### 1. AMoMo: The Future as a Query for World Motion Models
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
@@ -27,6 +15,18 @@ Text embeddings are a core representation in modern NLP, supporting tasks such a
 We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed fram...
 
 🔗 [Read on arXiv](http://arxiv.org/abs/2612.29449v1)
+
+---
+
+### 2. On Post-Hoc Dimensionality Reduction of Text Embeddings
+
+![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-17 · ✍️ Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber +3 more
+
+Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding bac...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.29450v1)
 
 ---
 
