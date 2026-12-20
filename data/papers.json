@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-19T05:56:15.515849+00:00",
+  "updated": "2026-12-20T05:55:40.058996+00:00",
   "papers": [
-    {
-      "title": "AMoMo: The Future as a Query for World Motion Models",
-      "url": "http://arxiv.org/abs/2612.29449v1",
-      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed fram",
-      "authors": [
-        "Xiaoqian Liang",
-        "Hongyuan Chen",
-        "Yongshan Zhu",
-        "Binbin Huang",
-        "Anpei Chen"
-      ],
-      "published": "2026-12-17",
-      "categories": [
-        "cs.CV"
-      ]
-    },
     {
       "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
       "url": "http://arxiv.org/abs/2612.29450v1",
@@ -33,6 +17,22 @@
       "categories": [
         "cs.CL",
         "cs.IR"
+      ]
+    },
+    {
+      "title": "AMoMo: The Future as a Query for World Motion Models",
+      "url": "http://arxiv.org/abs/2612.29449v1",
+      "summary": "We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed fram",
+      "authors": [
+        "Xiaoqian Liang",
+        "Hongyuan Chen",
+        "Yongshan Zhu",
+        "Binbin Huang",
+        "Anpei Chen"
+      ],
+      "published": "2026-12-17",
+      "categories": [
+        "cs.CV"
       ]
     },
     {
