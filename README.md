@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-20 05:55 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-21 06:55 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. On Post-Hoc Dimensionality Reduction of Text Embeddings
-
-![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-17 · ✍️ Konstantinos Kalyfommatos, Andrianos Michail, Marius Huber +3 more
-
-Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding bac...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29450v1)
-
----
-
-### 2. AMoMo: The Future as a Query for World Motion Models
+### 1. Delta3R: Delta Memory for Streaming 3D Reconstruction
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-17 · ✍️ Xiaoqian Liang, Hongyuan Chen, Yongshan Zhu +2 more
+📅 2026-12-18 · ✍️ Yang Liu, Zhenwei Wang, Yijia Guo +9 more
 
-We introduce AMoMo, a world motion model that uses the future as a query to predict contact and the subsequent metric 3D motion from a single RGB image and a language instruction. In one forward pass of a pretrained video diffusion transformer, we aggregate the attention from future tokens to the observed tokens on the image grid and fuse it with instruction-conditioned features from observed fram...
+Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29449v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31363v1)
 
 ---
 
-### 3. RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking
+### 2. Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-17 · ✍️ Connor Dunlop, Pinar Yanardag
+📅 2026-12-18 · ✍️ Shengqiong Wu, Yu Zhao, Tianjie Ju +36 more
 
-Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient fram...
+The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offer...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29448v1)
-
----
-
-### 4. Self-Sparsifying Representations in Joint-Embedding Predictive Architectures
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-17 · ✍️ Shravan Venkatraman, Abdelrahman Shaker, Rao Muhammad Anwer +2 more
-
-Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We theref...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29447v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31362v1)
 
 ---
 
-### 5. Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-17 · ✍️ Umair Nawaz, Ufaq Khan, Abdelrahman M. Shaker +3 more
-
-Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor fo...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29444v1)
-
----
-
-### 6. OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-17 · ✍️ Tahira Kazimi, Connor Dunlop, Shubhankar Borse +3 more
-
-Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the effects of one event to the objects involved in another. For example, a scene depicting "smoke rising from an incense stic...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29445v1)
-
----
-
-### 7. What to Trust, What to Learn: A Grounded Learning Curriculum for Self-Evolving Large Multimodal Models
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-17 · ✍️ Ritesh Thawkar, Sara Ghaboura, Omkar Thawakar +4 more
-
-In the self-evolving paradigm of large multimodal models, a Proposer and a Solver derived from a shared backbone cooperate in a closed training loop: the Proposer generates questions from visual input, and the Solver's most frequent answer serves as a self-defined "golden label". This avoids human labels but raises a fundamental question: how is self-evolution steered, and can its self-rewarding s...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29446v1)
-
----
-
-### 8. Feed-forward Novel View Synthesis using Latent Representations for In-the-Wild Images
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-17 · ✍️ Jameel Hassan, Vishal M. Patel
-
-Recent feed-forward models have shown promise for novel view synthesis (NVS) from unconstrained photo collections. However, existing training setups offer limited coverage of real-world appearance variation, transient occlusion, or diverse source-view configurations, while differences in evaluation protocols complicate comparisons. We introduce the Wild-NVS dataset and benchmark, curated from inte...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29443v1)
-
----
-
-### 9. DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-17 · ✍️ Xin Zhou, Zongchuang Zhao, Zhibo Yang +3 more
-
-Coding agents can build 3D scenes through executable programs, but their ability to construct dynamic driving scenes from visual and textual inputs has not been systematically evaluated. Unlike static objects or rooms, driving scenes require separating ego and participant motion, preserving traffic interactions, and keeping motion plausible beyond the camera view. We therefore introduce DriveMirro...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29442v1)
-
----
-
-### 10. MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning
-
-![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-17 · ✍️ Yiwei Lyu, Stefano Ambrogio, Ziyun Li +6 more
-
-Zero-shot robotic planning with latent world models is a promising approach towards enabling manipulation without task-specific training. Existing approaches typically rely on a single camera view, limiting the precision of three-dimensional perception and robustness to occlusion. Extending these models to multiple views can improve planning accuracy, but substantially increases computational cost...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29441v1)
-
----
-
-### 11. Joint Discrete Diffusion
-
-![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-17 · ✍️ Andreas Bjerregaard, Ole Winther
-
-Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which adds a small linear-chain conditional random field (CRF) head to a frozen diffusion backbone to model...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29437v1)
-
----
-
-### 12. Inside a Visual Token: Modeling Bit Dependencies with Walsh Amplitudes
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-17 · ✍️ Zehao Chen, Guojun Liu
-
-Multiplying exact bit marginals can still underestimate the probability of common visual tokens. WalshDeg2 models the bits jointly by reweighting a learned product distribution with squared degree-two Walsh amplitudes and a positive tail. One network pass per context branch supports exact likelihoods and $O(Mk^2)$ sampling for $M$ channels and $k$ bits. On two frozen Imagenette contexts, four chan...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29435v1)
-
----
-
-### 13. Hybrid Analytic Differentiability for Physics Simulation
+### 3. CaRP: Confidence and Reliability in Parsing
 
 ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-12-17 · ✍️ Eliot Xing, Eric Heiden, Miles Macklin
+📅 2026-12-18 · ✍️ Morgan Fung, Mohammed Wazir Adain, Ritvik Pandey
 
-GPU-batched differentiable simulators usually obtain gradients through source-to-source auto-differentiation of the forward dynamics, implemented as operations in a tensor framework. Obtaining stable gradients this way can require ad hoc smoothing and modifications of the dynamics, solver, or integrator, thereby altering the forward simulation. In principle, MuJoCo's soft-contact and soft-constrai...
+Document parsers can achieve high overall accuracy while still making errors in individual words and blocks. Confidence scores are intended to indicate the reliability of these predictions. Despite this, well-calibrated scores can still provide little information about which predictions are wrong.   We introduce CaRP (Confidence and Reliability in Parsing), a benchmark for evaluating calibration, ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29429v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31361v1)
 
 ---
 
-### 14. FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation
+### 4. WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-18 · ✍️ Kiet A. Nguyen, Aneesh Vartakavi, Serdar Cellat +1 more
+
+Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. W...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31360v1)
+
+---
+
+### 5. Optimal Sequential Calibration
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-18 · ✍️ Georgy Noarov
+
+We exactly characterize the minimax exponent $γ^*$ for sequential binary calibration in terms of the sign preservation with reuse (SPR) game and a closely related weighted game, and give an efficient anytime forecaster that attains this exponent without knowing its value. Against every adaptive adversary, the forecaster's cumulative $\ell_1$ calibration error is at most $T^{γ^*+o(1)}$ in expectati...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31356v1)
+
+---
+
+### 6. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-18 · ✍️ Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli +6 more
+
+Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimen...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31348v1)
+
+---
+
+### 7. AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning
 
 ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-17 · ✍️ Qingle Liu, Chunyu Liu, Wenyi Li +20 more
+📅 2026-12-18 · ✍️ Rui Li, Zexin He, Chengkai Jin +2 more
 
-Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce FrontierCutBench, an end-to-end benchmark of 225 real-world tasks across 9 categories spanning everyday p...
+While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternati...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29424v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31345v1)
 
 ---
 
-### 15. Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding
+### 8. One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall
 
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
+![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-12-17 · ✍️ Tommaso Galliena, Austin T. Wang, Angel X. Chang
+📅 2026-12-18 · ✍️ Karol Musielinski, Fanurs Chi-En Teh, Artur Dubrawski
 
-Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencod...
+MassSpecGym evaluates de novo molecular structure elucidation with experimental training and test molecules separated by at least ten bond edits, but simulated augmentation can reintroduce close test analogs. In the original ICEBERG augmentation corpus distributed with FRIGID, 63.8% of test molecules have a training neighbor within one edit. To measure the effect of this exposure, we removed eithe...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.29421v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31335v1)
+
+---
+
+### 9. FrameSig-MMD: an SE(3) signature kernel distributional metric for protein backbones
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-18 · ✍️ Barbora Barancikova, Cristopher Salvi
+
+In response to the need for more principled distributional metrics for protein backbone generative models, we propose FrameSig-MMD. It sees a backbone as a path in SE(3) made of the relative motions between consecutive residues, and compares two sets of backbones by the maximum mean discrepancy (MMD) of a signature kernel for Lie-group-valued paths. The metric is invariant under rigid motions by c...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31333v1)
+
+---
+
+### 10. SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-18 · ✍️ Ethan Mendes, Syrine Belakaria, Alan Ritter +2 more
+
+Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectorie...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31328v1)
+
+---
+
+### 11. A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-18 · ✍️ Mikele Gajda, Bissan Ghaddar, Olivier Gallay
+
+We introduce and investigate the Multi-Compartment Pickup and Delivery Problem with Time Windows and Alternative Destinations (MCPDP-TWAD). Inspired by omnichannel and multi-retail delivery systems, we consider a fleet of vehicles with compartmentalized capacity serving multiple customer orders simultaneously. Each order consists of products, possibly with different pickup locations, and potential...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31324v1)
+
+---
+
+### 12. FireWatch: Dense Spatiotemporal Survival Prediction of Wildfires
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-18 · ✍️ Niklas Christoph Koser, Patryk Bartkowiak, Helge Wrede +3 more
+
+Wildfire preparedness depends on knowing where fire may arrive and how that risk accumulates over days to weeks. We formulate wildfire forecasting as a dense, discrete-time survival prediction task. Our model, FireWatch, uses a spatiotemporal transformer with a neural operator head and a survival loss trained on Earth observation data. This lets us predict the probability of first active-fire dete...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31316v1)
+
+---
+
+### 13. DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints
+
+![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-18 · ✍️ Zirui Yuan, Tongfei Lyu, Kai Wan +5 more
+
+Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising edits often conflict when integrated. We formulate this task as constrained multiobjective dispatch ...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31313v1)
+
+---
+
+### 14. Can Misalignment Spiral out of Control in AI Agent Teams?
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-18 · ✍️ Maria-Florina Balcan, Avrim Blum
+
+Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context is when and why such teams become increasingly misaligned if improper actions of some agents are vie...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31309v1)
+
+---
+
+### 15. IoTAuth: A Secure and Scalable Framework for Decentralized IoT Authentication
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-18 · ✍️ Swagatika Sahoo, Hamidreza Fereidouni, Abdelhakim Senhaji Hafid
+
+The rapid growth of Internet of Things (IoT) devices calls for authentication that is private, scalable and decentralized at the same time. Current frameworks often rely on centralized trust, disclose user data, or incur high computation and communication overhead. This paper proposes IoTAuth, a blockchain-enabled federated authentication framework for IoT systems. IoTAuth integrates four mechanis...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.31308v1)
 
 ---
 
