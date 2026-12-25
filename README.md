@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-24 07:04 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-25 07:26 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work
-
-![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-23 · ✍️ Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang
-
-Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle of other work. We build a simulated food-delivery platform and run six classic experiments on obedi...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39769v1)
-
----
-
-### 2. MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-23 · ✍️ Yen-Jen Wang, Shuying Deng, Haozhe Jiang +3 more
-
-We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closin...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39768v1)
-
----
-
-### 3. SolarWM-Lite: Less Is More for Interactive World Models
+### 1. Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-23 · ✍️ Junchao Huang, Shengju Qian, Zixin Zhang +12 more
+📅 2026-12-24 · ✍️ Shengqiong Wu, Michael Ying Yang, Long Chen +3 more
 
-Interactive video world models are usually improved with more data and more training steps, and each new capability often requires re-running the full pipeline of bidirectional training, teacher-forced training, and DMD. We present SolarWM-Lite, a training framework, and SolarWM-H3-Lite, its 33B camera-controlled world model. For data, we curate 67k clips, under 5% of a 1.43M-clip corpus, balancin...
+Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39765v1)
-
----
-
-### 4. WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?
-
-![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-23 · ✍️ Yuxuan Zhang, Yiwen Xie, Haoxiang Cao +52 more
-
-Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39766v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41457v1)
 
 ---
 
-### 5. Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-23 · ✍️ Jihyuk Byun, Jungmyung Wi, Geewook Kim
-
-Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and exi...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39754v1)
-
----
-
-### 6. New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-23 · ✍️ Shang Li, Muheng Li, Mohan Jiang +2 more
-
-We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compression, a method for choosing orbitals in density matrix renormalization group (DMRG) calculations. Small-scale DMRG selec...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39749v1)
-
----
-
-### 7. Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-23 · ✍️ Kamrul Hasan
-
-Flow-based intrusion detection datasets are usually cleaned by dropping identifiers and the timestamp column. We show that this does not remove capture time, and measure what the remaining time does to detection results. We define five channels through which time reaches flow features and audit six public releases. The four audited releases from one provider (BCCC) all carry a fault of the NTLFlow...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39747v1)
-
----
-
-### 8. Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-23 · ✍️ Lennart Röstel, Johannes Pitz, Leon Sievers +1 more
-
-We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior work, we give the agent no information about the initial object pose, so it must identify the pose through manipulation before it can reorient the object, all without dropping it. ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39744v1)
-
----
-
-### 9. DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts
-
-![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-23 · ✍️ Hongbo Zhao, Fanhu Zeng, Mingkun Yang +5 more
-
-Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are esp...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39741v1)
-
----
-
-### 10. ALBUM: Asset Localization By Unified Matching
+### 2. One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-23 · ✍️ Huachen Gao, Xin Zhang, Youjia Zhang +4 more
+📅 2026-12-24 · ✍️ Yiran Guan, Cheng Wang, Yuhan Liu +5 more
 
-We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-l...
+Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streamin...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39740v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41456v1)
 
 ---
 
-### 11. The Harness: One Agent Harness for Anything that Acts
+### 3. WorldShop: Training-Free Scene Editing for Interactive World Models
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-24 · ✍️ Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag
+
+Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is explored, revising content that has already been generated remains challenging. Existing approaches either require specialized training or rely on offline editing pipelines that di...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41455v1)
+
+---
+
+### 4. WAM Beats VLA on Most Tasks in a Controlled Comparison
 
 ![AI](https://img.shields.io/badge/cs.AI-orange) ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-23 · ✍️ Sihan Xu, Zilin Wang, Hui Shen +11 more
+📅 2026-12-24 · ✍️ Ying Wu, Boxuan Dong, Heshuai Li +6 more
 
-Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is asked for every action. Trained models are skilled and fast but narrow; foundation models are general but slow, costly, and unsafe when every action waits on them. We present The Har...
+Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39739v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41454v1)
 
 ---
 
-### 12. Code2Object : Benchmarking and Harnessing Agentic 3D Code Generation
+### 5. StreamFork: Ultra-Fast Parallel Streaming Video Reasoning
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-23 · ✍️ Qinfeng Xiao, Chenhan Jiang, Wenyi Li +9 more
+📅 2026-12-24 · ✍️ You Qin, Bobo Li, Roger Zimmermann +1 more
 
-Frontier MLLMs excel at structured mechanical CAD modeling, yet how well they transcribe arbitrary, in-the-wild 3D objects into artist-grade procedural code remains unclear. To bridge this gap, we introduce Code2Object across three core contributions. First, we construct Code2Object-Bench for wild-to-procedural 3D coding over 368 artist-authored assets across 11 categories, 40 subcategories, and d...
+Streaming video assistants decide at every update whether to stay silent, record or reply, but replies are rare, so their cost is dominated by waiting. Common proactive designs call the answer generator for each waiting decision, and separate monitors for concurrent requests re-encode the same frames. We present StreamFork, a dual-system framework for parallel streaming video reasoning. A lightwei...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39734v1)
-
----
-
-### 13. Characterizing and Optimizing LLM Serving on Chiplet GPUs
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-23 · ✍️ Chihan Cui, Yang Zhou, Ming Liu
-
-The transition from monolithic to chiplet-based GPUs challenges conventional LLM serving optimizations. Modern serving systems overlook physically distributed compute, memory, and I/O resources, causing performance anomalies during concurrent computation and communication. Diagnosing these anomalies is challenging because interference spans chiplet boundaries and depends on transfer direction, con...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39729v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41453v1)
 
 ---
 
-### 14. A harness for evaluating coding agents that build surrogate models
+### 6. RSIBench: Can AI Agents Improve Their Own Harnesses?
 
-![LG](https://img.shields.io/badge/cs.LG-purple)
+![CL](https://img.shields.io/badge/cs.CL-green)
 
-📅 2026-12-23 · ✍️ Maxwell Bolt, Maurice Reimer, Ilias Bilionis
+📅 2026-12-24 · ✍️ Yuxuan Zhang, Haoxiang Cao, Weicheng Gu +59 more
 
-Common engineering tasks, such as optimization and uncertainty quantification, require a large number of forward model solves and are often infeasible for expensive simulators. Approximating these simulators with machine learning surrogates pays the cost of training upfront to create an approximate model that computes a forward solve in milliseconds. Powerful reasoning large language models with c...
+Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39727v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41450v1)
 
 ---
 
-### 15. Axisymmetry-informed Neural Operators
+### 7. RGBX-SR: RGB-Guided Intrinsic Super-Resolution
 
-![LG](https://img.shields.io/badge/cs.LG-purple)
+![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-23 · ✍️ Hao Tang, Jianwei Chen, Jiongyu Zhu +2 more
+📅 2026-12-24 · ✍️ George Z. Wei, Michael Fischer, Krishna Kumar Singh +1 more
 
-Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structure...
+Intrinsic properties such as depth, surface normals, albedo, and irradiance support a range of vision and graphics tasks, yet existing prediction models often produce low-resolution outputs. We address the problem of upsampling and restoring low-resolution intrinsic maps using high-resolution RGB images as guidance. A key challenge is that boundaries in RGB images do not necessarily correspond to ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.39725v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41449v1)
+
+---
+
+### 8. Strongly Language-Centric Causal World Models
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-24 · ✍️ Shengqu Cai, Jiuhai Chen, Zhiyang Xu +8 more
+
+World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity along two dimensions: language granularity, measured by text tokens per frame and text update frequency, and language inte...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41447v1)
+
+---
+
+### 9. PixRenderer: VAE-Free Streaming Generative Reference Rendering
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-24 · ✍️ Guian Fang, Dongyue Lu, Shengju Qian +7 more
+
+Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41443v1)
+
+---
+
+### 10. Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-24 · ✍️ Wei Cao, Hao Zhang, Jiapeng Tang +5 more
+
+Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41441v1)
+
+---
+
+### 11. Seasoned Place: Benchmarking Spatial Understanding for Seasoned Robots
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-24 · ✍️ Jonguk Cheon, Jeonghwa Heo, Seokjin Park +4 more
+
+Robots that repeatedly operate in one place should become seasoned, learning how users' activities change object arrangements. Studying this ability requires long histories linking object states to the activities behind their changes. We introduce Seasoned Place, a real-world benchmark spanning two rooms, 180 chronologically ordered sessions, and 362 object instances. It provides RGB-D, LiDAR, and...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41439v1)
+
+---
+
+### 12. RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents
+
+![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-24 · ✍️ Zhexuan Xu, Yuchen Yan, Zuojun Li +28 more
+
+Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41437v1)
+
+---
+
+### 13. Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure
+
+![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-24 · ✍️ Guanlin Mo, Kangke Cheng, Hu Ding
+
+Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we pre...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41435v1)
+
+---
+
+### 14. Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-24 · ✍️ Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker +2 more
+
+Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the te...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41432v1)
+
+---
+
+### 15. Auditing LLM-as-a-Judge Biases in Decision Models
+
+![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-24 · ✍️ Wanqiong Deng, Zixiang Xu, Yue Zhao
+
+Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Generative LLM judges favor an answer for its position, a majority, an authority, or self-authorship; decision models are trained from such LLMs, their backbones. Do they carry these...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.41429v1)
 
 ---
 
