@@ -1,0 +1,270 @@
+{
+  "updated": "2026-12-29T07:54:25.085696+00:00",
+  "papers": [
+    {
+      "title": "ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation",
+      "url": "http://arxiv.org/abs/2612.44685v1",
+      "summary": "A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen speci",
+      "authors": [
+        "Jiarun Liu",
+        "Yutang Ge",
+        "Xueqing Chen",
+        "Changhao Nai",
+        "Boxiao Wang",
+        "Zhaoran Feng",
+        "Yaning Cui",
+        "Hanzheng Li",
+        "Peng Jin",
+        "Fanjie Xu",
+        "Xiaohong Ji",
+        "Tianci Yangfeng",
+        "Junjie Wang",
+        "Yongqi Jin",
+        "Zheng Zhang",
+        "Hongshuai Wang",
+        "Muhao Ge",
+        "Dongxu Cui",
+        "Qi Wen",
+        "Zexu Xiao",
+        "Kun Liu",
+        "Jiankun Wang",
+        "Jinbo Hu",
+        "Wenbo Shen",
+        "Baoshuo Jia",
+        "Ye Li",
+        "Ruoxue Liao",
+        "Linfeng Zhang",
+        "Weinan E",
+        "Guojiang Zhao",
+        "Zhifeng Gao"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
+      "url": "http://arxiv.org/abs/2612.44684v1",
+      "summary": "Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and cooperation within emerging frameworks referred to as the Internet of AI Agents. Users, however, are ultimately interested in the artifacts they seek to obtain rather than in the instruments, i.e., t",
+      "authors": [
+        "Raoul Raftopoulos",
+        "Giacomo Morabito"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.NI",
+        "cs.AI",
+        "cs.MA"
+      ]
+    },
+    {
+      "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
+      "url": "http://arxiv.org/abs/2612.44678v1",
+      "summary": "Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot overhead at the 6G air interface, allowing the transmission of pilot-free slots by tracking slot-wise channel variations through artificial intelligence algorithms. However, the spectral efficiency gains ",
+      "authors": [
+        "Bruno De Filippo",
+        "Carla Amatetti",
+        "Alessandro Vanelli-Coralli"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "eess.SP",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek",
+      "url": "http://arxiv.org/abs/2612.44674v1",
+      "summary": "Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and   evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and   Greek-English code-switching. We evalu",
+      "authors": [
+        "Georgios Syllas",
+        "Kosmas Kritsis",
+        "Georgios Paraskevopoulos",
+        "Vassilis Katsouros"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "ModuleFit: Preserving Module Composition in Model Merge",
+      "url": "http://arxiv.org/abs/2612.44671v1",
+      "summary": "Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts they combine and remain less competitive than training-based integration such as multi-teacher on-policy distillation (MOPD). We find that the composition of modules within each decoder layer is critical: resetting one projection of an exper",
+      "authors": [
+        "Ziheng Peng",
+        "Yan Hong",
+        "Jun Lan",
+        "Huijia Zhu",
+        "Weiqiang Wang",
+        "Xiting Wang"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model",
+      "url": "http://arxiv.org/abs/2612.44665v1",
+      "summary": "A machine-learning surrogate trusted with discovery decisions must generalise from composition and available structure, and report uncertainty that a decision can use. Here we couple a multimodal pretrained model to a regime-routed cascade that outputs calibrated ionic-conductivity (sigma) estimates, and ask how much model a search needs by setting the cascade beside simpler models at each step. T",
+      "authors": [
+        "Igor Gabriel Ito Iwakiri",
+        "Rafael Bessa Loureiro",
+        "Nuno M. Delgado",
+        "Erick Giovani Sperandio Nascimento",
+        "Idelfonso B. R. Nogueira"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.LG",
+        "cond-mat.mtrl-sci"
+      ]
+    },
+    {
+      "title": "HeLEOsat: Estimating Surface Solar Irradiance from Low-Earth Orbit Satellite Observations",
+      "url": "http://arxiv.org/abs/2612.44654v1",
+      "summary": "Surface solar irradiance is currently measured by pyranometers at single points, estimated from geostationary satellites on kilometre-scale grids, or mapped locally from all-sky imagers whose maps are calibrated and validated against point measurements only. Decametre-scale shortwave radiation maps derived from Low-Earth orbit (LEO) satellite imagery could fill this gap by providing a spatially re",
+      "authors": [
+        "Lot E. van Neerbos",
+        "Max Aragon",
+        "Jose Gomez",
+        "Quentin Paletta",
+        "Peter Naylor",
+        "Johannes Happich",
+        "Angela Meyer",
+        "Martin van Gijzen"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "GeoAct: Queryable Geometric Representations for Autonomous Driving",
+      "url": "http://arxiv.org/abs/2612.44652v1",
+      "summary": "Driving stacks need scene geometry that is metric at inference time and that downstream modules can read without re-running a reconstruction. We present GeoAct, a calibration-aware encoder that turns multi-camera image histories into one shared geometric memory. The memory is read in two ways: densely, by a DPT-style head predicting per-pixel metric depth and point maps, and sparsely, by a point q",
+      "authors": [
+        "Hai Yang",
+        "Anqing Jiang",
+        "Wenliang Su",
+        "Yang Chen",
+        "Huiting Wang",
+        "Shuo Wang",
+        "Yuwen Heng",
+        "Nan Li",
+        "Hao Sun"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ]
+    },
+    {
+      "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
+      "url": "http://arxiv.org/abs/2612.44651v1",
+      "summary": "Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go-MLLM-Bench, which pairs images, exact board matrices and move histories for 300 positions from distinct games of $19\\times 19$ Go. We score board reading and move prediction o",
+      "authors": [
+        "Jiaqing Xie",
+        "Ziheng Chi",
+        "Shifan Zhao"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ]
+    },
+    {
+      "title": "From Predictive Information to Intervention Value in Time Series Foundation Models",
+      "url": "http://arxiv.org/abs/2612.44650v1",
+      "summary": "If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal can elicit different responses. We isolate the value of amplification by comparing two Gaussian tasks with equal optimal gains from companion series. On 18,432 matched pairs, doubling companion contributions in Chronos-2 reduced quantile l",
+      "authors": [
+        "Lilian Xu",
+        "Bertrand Hassani"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.CL"
+      ]
+    },
+    {
+      "title": "FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms",
+      "url": "http://arxiv.org/abs/2612.44648v1",
+      "summary": "We study preference learning for teams of seven simulated drones. Under neutral instructions, a language model chose the longer flight in 55.9% of 143 comparisons with step counts hidden and 93.7% on the same pairs with counts shown. We trained policies on separate judgments that prioritized survival. Averaging step scores left their offset undetermined. Shifting that offset changed survival witho",
+      "authors": [
+        "Hadi Fares",
+        "Ammar Mohanna"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.MA",
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent",
+      "url": "http://arxiv.org/abs/2612.44646v1",
+      "summary": "Projected online gradient descent (OGD) attains the smallest worst-case static regret among deterministic projected span methods. We prove this result for a known horizon $T$ when the adversary supplies the initial point and a compact convex domain of diameter at most $D$ in any finite dimension. Each loss is $μ$-strongly convex ($μ\\geq 0$), and each observed subgradient has norm at most $L$. The ",
+      "authors": [
+        "Erwan Meunier",
+        "Julien M. Hendrickx"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.LG",
+        "math.OC"
+      ]
+    },
+    {
+      "title": "Where Does the Video Go? Tracing and Steering Visual Evidence Flow for Hallucination Mitigation in VideoLLMs",
+      "url": "http://arxiv.org/abs/2612.44641v1",
+      "summary": "Video Large Language Models (VideoLLMs) remain prone to spatial and temporal hallucinations. Existing methods often treat these two types of hallucination in isolation, steering model decoding through spatial or temporal perturbations. However, spatial and temporal understanding jointly emerge from a unified causal encoding process through which visual evidence propagates within the language model",
+      "authors": [
+        "Yukun He",
+        "Ke Liang",
+        "Tianrui Liu",
+        "Xiaoli Liang",
+        "Jun-Jie Huang"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.CV"
+      ]
+    },
+    {
+      "title": "Stability of human review allocation under shared Wasserstein uncertainty",
+      "url": "http://arxiv.org/abs/2612.44638v1",
+      "summary": "In classification workflows that combine artificial intelligence (AI) with human review, a team must allocate a fixed number of reviews using benefit estimates drawn from selectively recorded judgments. How far can the underlying error distributions change before a different review list becomes preferable? For finite outcome spaces and matroid-base constraints, we derive the largest shared Wassers",
+      "authors": [
+        "Renlong Jie",
+        "Chen Chu",
+        "Zhiqi Shao"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.LG"
+      ]
+    },
+    {
+      "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
+      "url": "http://arxiv.org/abs/2612.44629v1",
+      "summary": "Large language model unlearning seeks to remove unwanted knowledge without costly retraining. Prevailing unlearning methods typically rely on suppression-based approaches that lower the probability of specific responses. However, our diagnostic analysis across five baselines reveals that much of the suppressed probability mass consistently flows toward the model's original top-$k$ preferences, whi",
+      "authors": [
+        "Peng Cui",
+        "Xiaotian Lin",
+        "Hongcheng Gao",
+        "Luqing Wang",
+        "Yuyu Luo",
+        "Lijie Hu"
+      ],
+      "published": "2026-12-28",
+      "categories": [
+        "cs.AI"
+      ]
+    }
+  ]
+}
