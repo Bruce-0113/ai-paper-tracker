@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-29 07:54 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-30 07:39 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. ShiftMind: Dual-System Reinforcement Learning for NMR Structure Elucidation
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-28 · ✍️ Jiarun Liu, Yutang Ge, Xueqing Chen +28 more
-
-A decade of research on molecular, protein and crystal structure prediction has yielded specialist models and, more recently, LLM agents, but how best to combine them in a unified training framework remains open. We introduce dual-system reinforcement learning (RL) and use it to train ShiftMind, an agent that infers molecular structures from nuclear magnetic resonance (NMR) spectra. A frozen speci...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44685v1)
-
----
-
-### 2. Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-28 · ✍️ Raoul Raftopoulos, Giacomo Morabito
-
-Current infrastructures for autonomous AI systems organize collaboration around agents. Accordingly, significant research efforts are being devoted to enabling agent interconnection, coordination, and cooperation within emerging frameworks referred to as the Internet of AI Agents. Users, however, are ultimately interested in the artifacts they seek to obtain rather than in the instruments, i.e., t...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44684v1)
-
----
-
-### 3. Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-28 · ✍️ Bruno De Filippo, Carla Amatetti, Alessandro Vanelli-Coralli
-
-Sixth-generation (6G) non-terrestrial networks promise ubiquitous coverage but operate under link-budget-limited spectral efficiency. Channel prediction emerges as a key technique to reduce pilot overhead at the 6G air interface, allowing the transmission of pilot-free slots by tracking slot-wise channel variations through artificial intelligence algorithms. However, the spectral efficiency gains ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44678v1)
-
----
-
-### 4. AthenaTTS-Bench: Evaluation Framework for Complex Linguistic Challenges in Modern Greek
-
-![LG](https://img.shields.io/badge/cs.LG-purple) ![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-28 · ✍️ Georgios Syllas, Kosmas Kritsis, Georgios Paraskevopoulos +1 more
-
-Text-to-speech (TTS) quality is high for high-resource languages, but evaluation infrastructure remains scarce elsewhere. We introduce AthenaTTS-Bench, a stratified benchmark and   evaluation framework for Modern Greek, targeting phenomena that challenge TTS: gender-agreeing numeral expansion, acronym reading-style ambiguity, abbreviations, punctuation, and   Greek-English code-switching. We evalu...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44674v1)
-
----
-
-### 5. ModuleFit: Preserving Module Composition in Model Merge
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-28 · ✍️ Ziheng Peng, Yan Hong, Jun Lan +3 more
-
-Model merging combines fine-tuned experts into a single model without joint retraining. However, existing merging methods still fall well short of the experts they combine and remain less competitive than training-based integration such as multi-teacher on-policy distillation (MOPD). We find that the composition of modules within each decoder layer is critical: resetting one projection of an exper...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44671v1)
-
----
-
-### 6. Calibrated uncertainty for the discovery of superionic solid electrolytes: a regime-routed cascade on a multimodal pretrained model
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-28 · ✍️ Igor Gabriel Ito Iwakiri, Rafael Bessa Loureiro, Nuno M. Delgado +2 more
-
-A machine-learning surrogate trusted with discovery decisions must generalise from composition and available structure, and report uncertainty that a decision can use. Here we couple a multimodal pretrained model to a regime-routed cascade that outputs calibrated ionic-conductivity (sigma) estimates, and ask how much model a search needs by setting the cascade beside simpler models at each step. T...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44665v1)
-
----
-
-### 7. HeLEOsat: Estimating Surface Solar Irradiance from Low-Earth Orbit Satellite Observations
+### 1. PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-28 · ✍️ Lot E. van Neerbos, Max Aragon, Jose Gomez +5 more
+📅 2026-12-29 · ✍️ Yawen Luo, Nanxuan Zhao, Ziwen Chen +5 more
 
-Surface solar irradiance is currently measured by pyranometers at single points, estimated from geostationary satellites on kilometre-scale grids, or mapped locally from all-sky imagers whose maps are calibrated and validated against point measurements only. Decametre-scale shortwave radiation maps derived from Low-Earth orbit (LEO) satellite imagery could fill this gap by providing a spatially re...
+Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44654v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47191v1)
 
 ---
 
-### 8. GeoAct: Queryable Geometric Representations for Autonomous Driving
+### 2. Imagine a World with an Evolving Panoramic Memory
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-28 · ✍️ Hai Yang, Anqing Jiang, Wenliang Su +6 more
+📅 2026-12-29 · ✍️ Sibo Wu, Binbin Huang, Shenhan Qian +2 more
 
-Driving stacks need scene geometry that is metric at inference time and that downstream modules can read without re-running a reconstruction. We present GeoAct, a calibration-aware encoder that turns multi-camera image histories into one shared geometric memory. The memory is read in two ways: densely, by a DPT-style head predicting per-pixel metric depth and point maps, and sparsely, by a point q...
+We present GenFusion360, a method that generates and progressively revises explorable 3D scenes through an evolving panoramic memory. This memory consists of a compact set of panoramas at distinct camera centers, preserving image-space appearance across rounds while providing broad coverage, parallax, and complementary visibility. Given unposed perspective photographs, a feed-forward model reconst...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44652v1)
-
----
-
-### 9. Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\times 19$ Go
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-28 · ✍️ Jiaqing Xie, Ziheng Chi, Shifan Zhao
-
-Multimodal models are increasingly expected to act on what they see, but reading a scene, choosing an action from it and updating it after the action are different skills that one success rate mixes together. We introduce Go-MLLM-Bench, which pairs images, exact board matrices and move histories for 300 positions from distinct games of $19\times 19$ Go. We score board reading and move prediction o...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44651v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47188v1)
 
 ---
 
-### 10. From Predictive Information to Intervention Value in Time Series Foundation Models
+### 3. Bridging Perceptual and Analytic Dynamics via Function Alignment
 
-![CL](https://img.shields.io/badge/cs.CL-green)
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-28 · ✍️ Lilian Xu, Bertrand Hassani
+📅 2026-12-29 · ✍️ Yuxuan Wu, Gus Xia
 
-If observing another time series helps a forecaster, should the model give it more weight? Even a redundant view can change accuracy, and the same recent signal can elicit different responses. We isolate the value of amplification by comparing two Gaussian tasks with equal optimal gains from companion series. On 18,432 matched pairs, doubling companion contributions in Chronos-2 reduced quantile l...
+Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive function...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44650v1)
-
----
-
-### 11. FLARE: Flight Length and Reward Estimation from LLM Preferences in Drone Swarms
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-28 · ✍️ Hadi Fares, Ammar Mohanna
-
-We study preference learning for teams of seven simulated drones. Under neutral instructions, a language model chose the longer flight in 55.9% of 143 comparisons with step counts hidden and 93.7% on the same pairs with counts shown. We trained policies on separate judgments that prioritized survival. Averaging step scores left their offset undetermined. Shifting that offset changed survival witho...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44648v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47187v1)
 
 ---
 
-### 12. Minimax Regret and Uniqueness of Optimal Stepsizes for Projected Online Gradient Descent
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-28 · ✍️ Erwan Meunier, Julien M. Hendrickx
-
-Projected online gradient descent (OGD) attains the smallest worst-case static regret among deterministic projected span methods. We prove this result for a known horizon $T$ when the adversary supplies the initial point and a compact convex domain of diameter at most $D$ in any finite dimension. Each loss is $μ$-strongly convex ($μ\geq 0$), and each observed subgradient has norm at most $L$. The ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44646v1)
-
----
-
-### 13. Where Does the Video Go? Tracing and Steering Visual Evidence Flow for Hallucination Mitigation in VideoLLMs
+### 4. WorldBind: Surfel-Anchored Memory for Persistent World Generation
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-28 · ✍️ Yukun He, Ke Liang, Tianrui Liu +2 more
+📅 2026-12-29 · ✍️ Zijie Wu, Wenbo Hu, Wangbo Yu +4 more
 
-Video Large Language Models (VideoLLMs) remain prone to spatial and temporal hallucinations. Existing methods often treat these two types of hallucination in isolation, steering model decoding through spatial or temporal perturbations. However, spatial and temporal understanding jointly emerge from a unified causal encoding process through which visual evidence propagates within the language model...
+Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit o...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44641v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47186v1)
 
 ---
 
-### 14. Stability of human review allocation under shared Wasserstein uncertainty
+### 5. Toner: Improving Muon and AdamW with Input Geometry
 
 ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-12-28 · ✍️ Renlong Jie, Chen Chu, Zhiqi Shao
+📅 2026-12-29 · ✍️ Mohamad Amin Mohamadi, Kaiyue Wen, Tianhao Wang +1 more
 
-In classification workflows that combine artificial intelligence (AI) with human review, a team must allocate a fixed number of reviews using benefit estimates drawn from selectively recorded judgments. How far can the underlying error distributions change before a different review list becomes preferable? For finite outcome spaces and matroid-base constraints, we derive the largest shared Wassers...
+In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates whe...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44638v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47176v1)
 
 ---
 
-### 15. Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning
+### 6. Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-29 · ✍️ Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong
+
+For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under ...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47173v1)
+
+---
+
+### 7. Selection Regret: Validating Automatic Evaluators for Robot Policies
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-29 · ✍️ Dongda Li, Senem Velipasalar
+
+Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47170v1)
+
+---
+
+### 8. Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-29 · ✍️ Egor Surkov, Andrey Savochkin, Grigorii Gulii +9 more
+
+Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data. We introduce a benchmark spanning 1...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47169v1)
+
+---
+
+### 9. Poisson Limits of Bernoulli Bandits
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-29 · ✍️ Wenjia Ba, Lin Fan, Peter W. Glynn +1 more
+
+We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discrete-time Bernoulli bandit can be approximated by those of corresponding policies in...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47167v1)
+
+---
+
+### 10. WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
 
 ![AI](https://img.shields.io/badge/cs.AI-orange)
 
-📅 2026-12-28 · ✍️ Peng Cui, Xiaotian Lin, Hongcheng Gao +3 more
+📅 2026-12-29 · ✍️ Suhwan Choi, Jaeyoon Jung, Seonghu Jeon +12 more
 
-Large language model unlearning seeks to remove unwanted knowledge without costly retraining. Prevailing unlearning methods typically rely on suppression-based approaches that lower the probability of specific responses. However, our diagnostic analysis across five baselines reveals that much of the suppressed probability mass consistently flows toward the model's original top-$k$ preferences, whi...
+Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is n...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.44629v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47164v1)
+
+---
+
+### 11. Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-29 · ✍️ Deepti Gupta, Lulu Xie, Akshay Mhatre +3 more
+
+Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically b...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47157v1)
+
+---
+
+### 12. Trojan Workers in Decentralized LLM Inference
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-29 · ✍️ Niccolò Ronchetti
+
+Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easi...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47153v1)
+
+---
+
+### 13. Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-29 · ✍️ Yi Han, Hai-Xiao Wang
+
+Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When scores come from a single model law, we prove that Gaussian score error at one low level can be exponentially small while m...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47148v1)
+
+---
+
+### 14. PixelWorld: Physically Consistent Video Generation with Pixel Programming
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-29 · ✍️ Siyuan Ma, Ruotian Peng, Yuntian Wang +11 more
+
+Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical ...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47147v1)
+
+---
+
+### 15. uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting
+
+![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-29 · ✍️ Yohannis Kifle Telila, Dumindu Tissera, Katarina Grolinger
+
+Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, aggregating sensitive data for centralized model training raises privacy concerns. Federated learning...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.47137v1)
 
 ---
 
