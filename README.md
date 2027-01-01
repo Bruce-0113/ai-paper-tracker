@@ -1,188 +1,188 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2026-12-31 07:43 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2027-01-01 07:53 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
 ---
 
-### 1. AnthroVLA: Towards Human-Like Whole-Body Intelligence
-
-![AI](https://img.shields.io/badge/cs.AI-orange) ![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-30 · ✍️ Xuchuan Chen, Zekun Qi, Yintianrun Zhang +11 more
-
-Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We prese...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49157v1)
-
----
-
-### 2. In-context calibration enables universal motor decoding across individuals, tasks and species
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-30 · ✍️ Mu Nan, Changmin Chen, Chenghan Xie +7 more
-
-Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species wit...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49156v1)
-
----
-
-### 3. Threat Protection Configuration for AI-Assisted Programming
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-30 · ✍️ Chao Zhang, Abe Davis
-
-AI coding assistants reduce programming effort, but over-reliance on them can bypass the attention, understanding, and judgment that programmers would otherwise exercise when writing code themselves. A programmer prompting an AI may reasonably want to finish the task at hand with little effort, even when longer-term goals, such as learning and software quality, call for more. Other stakeholders, s...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49152v1)
-
----
-
-### 4. Weight-Space 3D Object Localization on Real-World NeRFs
-
-![CV](https://img.shields.io/badge/cs.CV-blue) ![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-30 · ✍️ Azeez Abdikarim, Simon Matern, Olaf Hellwich
-
-We extend weight-space learning to 3D object localization in real-world scenes. We focus on a triplane-based NeRF (Tri-MipRF) because it trains quickly, reconstructs scenes with high quality, and stores axis-aligned feature planes (mipmaps) that preserve spatial locality. Adapted image-based encoders can use these mipmaps to predict 3D bounding boxes directly from the weights of the implicit neura...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49149v1)
-
----
-
-### 5. Steering and certified editing with nearest prototypes
-
-![LG](https://img.shields.io/badge/cs.LG-purple) ![CL](https://img.shields.io/badge/cs.CL-green)
-
-📅 2026-12-30 · ✍️ Akshay Balsubramani
-
-Editing a fact in a language model, or steering its hidden states, can disturb answers that should stay the same. We limit this with a few stored points in the model's representation space, called prototypes. To edit a fact, we store points for its subject and a vector that brings out the new answer. A vector is added only where a text's representation comes close to a stored point, and it is the ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49148v1)
-
----
-
-### 6. Loocas: a skillful small looped neural network for global weather forecasting
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-30 · ✍️ Zhanxiang Hua, Chengqian Ma
-
-A numerical weather model forecasts the atmosphere by applying the same equations again and again. Learned transformer weather models have mostly taken another path to skill: they stack more layers, each with its own weights, and have grown to hundreds of millions or billions of parameters. We ask whether a learned model can also gain depth by reuse. In every forecast step, Loocas passes the state...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49145v1)
-
----
-
-### 7. Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks
-
-![AI](https://img.shields.io/badge/cs.AI-orange) ![CV](https://img.shields.io/badge/cs.CV-blue)
-
-📅 2026-12-30 · ✍️ Jhojan Asdrubal Orozco Mompotes, Andres Felipe Muñoz Prado, Daniela Andrea Diaz Medina +1 more
-
-Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deploym...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49141v1)
-
----
-
-### 8. Center Then Whiten: Benchmarking Frozen ViTs on Dense Matching
+### 1. FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-30 · ✍️ Luca Scharr, Pablo Acuaviva, Paolo Favaro
+📅 2026-12-31 · ✍️ Gyeongrak Choe, Yeonsoo Park, Jeonghwa Heo +3 more
 
-Finding the same point in two views of a scene is a natural test of a vision model. Yet cosine matching with frozen vision transformers can favor unrelated points simply because they occupy the same image location. Consider how DINOv2 and DINOv3 compare on two dense matching benchmarks, NAVI and SPair-71k. DINOv3 scores slightly higher on both if we extract its features before final normalization ...
+Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea i...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49134v1)
-
----
-
-### 9. FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-30 · ✍️ Renwei Deng, Yang He, Linyi Li
-
-Changing a few pixels can be enough to flip an image classifier's prediction. Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out. FocusBranch tackles this problem by branch-and-bound over nodes, i.e., sets of perturbed images, and verifies more instances than earlier tools. However, its evaluation ...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49125v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51199v1)
 
 ---
 
-### 10. Optimizing Differentially Private Inference for Heterogeneous Data Partitions
-
-![AI](https://img.shields.io/badge/cs.AI-orange)
-
-📅 2026-12-30 · ✍️ M. Amin Rahimian, Marios Papachristou, Yuxin Liu
-
-We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\varepsilon_i$-differential privacy. For Gaussian mean testing, each center sums bounded transformations of individual observations and adds Laplace noise calibrated to the transformation's range. As the nu...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49124v1)
-
----
-
-### 11. An Optimal Memory Lower Bound for Learning Parity with Noise
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-30 · ✍️ Alexander A. Sherstov, Andrey A. Storozhenko
-
-In the parity learning problem, an unknown vector $x\in\mathbb{F}_2^n$ is to be recovered from a stream of random linear equations in $x$. In a seminal paper, Raz (FOCS 2016) proved that every learner requires $Ω(n^2)$ bits of memory or $2^{Ω(n)}$ equations. Garg, Kothari, Liu, and Raz (RANDOM 2021) considered the fundamental problem of learning parity with noise, where each equation is correct wi...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49123v1)
-
----
-
-### 12. GraphSim: A Library for GNN-based Rigid-Body Physics Prediction
-
-![LG](https://img.shields.io/badge/cs.LG-purple)
-
-📅 2026-12-30 · ✍️ Zongyao Yi, Joachim Hertzberg, Martin Atzmueller
-
-Graph neural network (GNN) simulators predict the motion of rigid objects in contact by encoding a scene as a graph of interacting mesh or object nodes and processing it with message passing. This encode-process-decode pipeline is shared by several published methods, but only as separate codebases, if publicly available at all, which makes them hard to compare and benchmark. We present GraphSim, a...
-
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49119v1)
-
----
-
-### 13. Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception
+### 2. WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene
 
 ![CV](https://img.shields.io/badge/cs.CV-blue)
 
-📅 2026-12-30 · ✍️ Arya Rachman, Jürgen Seiler, André Kaup
+📅 2026-12-31 · ✍️ Jiahua Dong, Shuai Tang, Yu-Xiong Wang
 
-Vehicle perception sensors require accurate calibration for multi-modal sensor fusion. In practice, such sensors undergo end-of-line calibration. However, mechanical displacement, vibration, and temperature variations can affect their calibration during vehicle operation. Therefore, we consider continuous self-calibration under natural driving conditions. State-of-the-art methods often rely on dee...
+Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49116v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51197v1)
 
 ---
 
-### 14. QMimic: Simple and Fast Humanoid Motion Tracking with Model-Free Off-Policy Reinforcement Learning
+### 3. Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior
+
+![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-31 · ✍️ Samarth Raina, Vidhi Bhutani, Raj Milind Taware +5 more
+
+Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixe...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51184v1)
+
+---
+
+### 4. Clio: Long Video Generation with Memory Caching
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-31 · ✍️ Arshia Izadyari, Alireza Mirrokni, Sadegh Mohammadian +2 more
+
+Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is prohibitively expensive. Recent approaches based on neural memories offer a more scalable alternati...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51179v1)
+
+---
+
+### 5. Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-31 · ✍️ Zibing Wang, Mojtaba Safari, Shansong Wang +2 more
+
+Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use the low-count image only as a conditioning input. ReSPET is a residual-scaled diffusion bridge for recovering full-count whole-body PET images: sampling starts from the low-count ima...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51173v1)
+
+---
+
+### 6. High-dimensional Bayesian Inversion with Black-box Simulators
 
 ![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-12-30 · ✍️ Thomas Bi, Carmelo Sferrazza, Raffaello D'Andrea
+📅 2026-12-31 · ✍️ Dhruv V. Patel, Jonghyun Lee, Matthew W. Farthing +2 more
 
-A single policy that tracks more than 100,000 humanoid motions can now be trained within minutes on a single GPU. Most existing methods do so by backpropagating through a learned world model or a differentiable simulator. In this report, we show that model-free off-policy reinforcement learning can do the same without a world model or simulator gradients. We present QMimic, which scales up HE-Fast...
+Efficient black-box simulation models are fundamental in hydrology and subsurface characterization due to their accuracy in mimicking complex subsurface processes. However, they do not provide practical ways to compute derivatives, making them incompatible with current state-of-the-art derivative-based Bayesian inference techniques such as advanced MCMC methods, like Hamiltonian Monte Carlo, or me...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49114v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51164v1)
 
 ---
 
-### 15. Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models
+### 7. Supervised extrapolation of quantum many-body eigenstates with neural networks
 
-![LG](https://img.shields.io/badge/cs.LG-purple) ![CL](https://img.shields.io/badge/cs.CL-green)
+![LG](https://img.shields.io/badge/cs.LG-purple)
 
-📅 2026-12-30 · ✍️ Tongyao Zhu, Wai Hong Teh, Timothy Baldwin +1 more
+📅 2026-12-31 · ✍️ Shouvik Sur, Sayan Mitra, Chandan Setty
 
-Looped language models scale test-time computation by repeatedly applying a block of transformer layers. Despite weight sharing across loops, we find that a model can recall seemingly forgotten facts by running for fewer or more loops. On TOFU, negative preference optimization (NPO) induces forgetting at whichever loop we supervise in Ouro-2.6B, but not at all four loops. Even when we inject and u...
+Amongst quantum manybody methods exact diagonalization enjoys the unique advantage of producing the exact eigenstates of many-body Hamiltonians when not limited by the exponential growth of the many-body Hilbert space. Here, we investigate the extent to which neural quantum states, trained on exact diagonalization data at computationally affordable sizes of strongly correlated electronic systems, ...
 
-🔗 [Read on arXiv](http://arxiv.org/abs/2612.49111v1)
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51148v1)
+
+---
+
+### 8. LEGO SAM: Segment Any LEGO Model through Chain of Disassembly
+
+![CV](https://img.shields.io/badge/cs.CV-blue)
+
+📅 2026-12-31 · ✍️ Jiahao Ge, Hanyou Zheng, Runsong Zhu +2 more
+
+This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual ev...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51139v1)
+
+---
+
+### 9. Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-31 · ✍️ Oliver Zahn
+
+Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records whic...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51130v1)
+
+---
+
+### 10. LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
+
+![CV](https://img.shields.io/badge/cs.CV-blue) ![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-31 · ✍️ Ciem Cornelissen, Sam Leroux, Pieter Simoens
+
+World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep tr...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51122v1)
+
+---
+
+### 11. Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning
+
+![CL](https://img.shields.io/badge/cs.CL-green) ![AI](https://img.shields.io/badge/cs.AI-orange) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-31 · ✍️ Zixiang Xu, Yuyang Peng, Chenxiao Yu +2 more
+
+State tracking asks a model to answer questions about the state that a sequence of updates produces. A multimodal large language model can answer such a question correctly under two orders of the same updates even when the relative likelihood of the correct answer differs between them, which accuracy does not reveal. We introduce final-state sufficiency as a requirement on state tracking: once the...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51117v1)
+
+---
+
+### 12. Modeling Longitudinal Patient States with an EHR World Model
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-31 · ✍️ Zikun Wan, Pengcheng Qiu, Jiaen You +6 more
+
+Medical world models offer a framework for representing evolving patient states and anticipating future clinical outcomes. Longitudinal electronic health records (EHRs) provide a rich foundation for this goal, but their long, irregular event sequences and heterogeneous measurements complicate patient-state modeling. Here we introduce EHR-State, an EHR world model with more than 1B parameters that ...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51114v1)
+
+---
+
+### 13. Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange) ![CL](https://img.shields.io/badge/cs.CL-green)
+
+📅 2026-12-31 · ✍️ Ziyang Xu, Haitian Zhong, Hao Zhou +4 more
+
+Outcome-supervised reinforcement learning with verifiable rewards (RLVR) improves reasoning without critics, yet uniform credit fails under perturbed premises by conflating prompt-coupled steps with boilerplate and triggering negative-sample entropy explosion, while chain-of-thought (CoT) grading risks obfuscation. We make two intertwined contributions. First, we prove the Zero-Reward-Free-Bias Th...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51113v1)
+
+---
+
+### 14. Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory
+
+![LG](https://img.shields.io/badge/cs.LG-purple) ![AI](https://img.shields.io/badge/cs.AI-orange)
+
+📅 2026-12-31 · ✍️ Oliver Zahn
+
+A deployed language model stays fixed, whereas the libraries and facts it was trained on continue to change. We ask what continued training from a store of versioned facts must contain for a model to retain prior knowledge, to learn that a fact has changed, and to apply the change. In our tests, retaining prior knowledge was the most tractable requirement. When replay covered the earlier facts, fo...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51103v1)
+
+---
+
+### 15. Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer
+
+![CL](https://img.shields.io/badge/cs.CL-green) ![LG](https://img.shields.io/badge/cs.LG-purple)
+
+📅 2026-12-31 · ✍️ Shivesh Rane
+
+Variable-loop transformers spend test-time compute vertically by repeating a recurrent layer block L times per token, rather than horizontally via longer Chain-of-Thought (CoT) traces. One might expect length-penalized reinforcement learning (RL) to push multi-loop models (L>1) to shift sequential reasoning from text into hidden loops. I test this via controlled GRPO on TML-d24-varloop-research (T...
+
+🔗 [Read on arXiv](http://arxiv.org/abs/2612.51096v1)
 
 ---
 
