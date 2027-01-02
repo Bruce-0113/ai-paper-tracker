@@ -1,6 +1,6 @@
 # 🤖 Daily AI Papers
 
-> Auto-updated every day at 09:00 Taipei time · Last sync: **2027-01-01 07:53 UTC**
+> Auto-updated every day at 09:00 Taipei time · Last sync: **2027-01-02 07:32 UTC**
 
 Tracking: `cs.AI` · `cs.LG` · `cs.CV` · `cs.CL`
 
